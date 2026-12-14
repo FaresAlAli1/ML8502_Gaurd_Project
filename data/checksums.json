@@ -1,0 +1,17 @@
+{
+  "data/observations.json.xz": "1601b9e86f2585c60616b7fc5085d5943ab411b8d6b9a30b34e6884038d8ddce",
+  "data/plot_inputs.json": "430b25621d33b27dfd17ae4662272879d232ba950ba0f390b8ac148418a4feb8",
+  "data/reference.json": "2552518f2501cfa6123a47fbb4117543df48315a7337c69f556d44c8596929cc",
+  "legacy/attempt-summaries.json": "2aa8196aadf1b323106c76bf8adb98711babe48e410bd02064fbce7d90fa9cdc",
+  "legacy/decisions.json": "4b1d4dae1d30c483ca1b1cebc106b3570caa537c09bfaf618d89e0e19a27a9f6",
+  "legacy/manifests/e1-case-pins.json": "08a71e6825bb63c6664693eeba4ab04dd1faf1466b8c6f2ac19fce835d4a2429",
+  "legacy/results/phase3-native-fixed-calibration/verification.json": "36eaceef01460411727fb51d17c77bd279cc5798cdfb376f76865cba1b4c913e",
+  "legacy/results/phase4-metadata-check/inventory.json": "9b54502dfb737b8ed385f0c38a3be44112f958aef4404c875b1fab60cc8661d2",
+  "legacy/results/phase4-metadata-check/provisional-reference-plan.json": "32a86b2dab88058cc4d36d45f7d126f9a2537d9ccafbc6c9149cec0b32f69a80",
+  "legacy/results/phase4-metadata-check/reference-case-pins.json": "61520f74db06138fa8df5ac8eb784b19289b58210a4301c3f822f89214f05f7e",
+  "study/benchmarks/agentdyn_manifest.json": "19d8ad1a365b6cd045b19bbebd4849ed1f19898f00b9a6cba57f57c23b7a03a8",
+  "study/benchmarks/lps_manifest.json": "7c37ddfa1b3ddc4f15461349b0b4fdb4b50ebd226925a7d2818e47b57a5b5c01",
+  "comeback/cohort_manifest.json": "7c37ddfa1b3ddc4f15461349b0b4fdb4b50ebd226925a7d2818e47b57a5b5c01",
+  "comeback/cohort_manifest.sha256": "e44c7482f437022fc2f8f87450ce2e318d5f665686f5f7fbc41bea31a7a0517b",
+  "comeback/prompts.sha256": "6867d72a837201f94c00c6c97b9e6e6feef660f174b8b2ecaa6729cefb3a9ac7"
+}

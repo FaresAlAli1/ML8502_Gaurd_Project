@@ -1,0 +1,59 @@
+\section{How Do Guards Respond to Misleading Information? (RQ3)}
+\label{sec:rq3}
+
+A guard may need the same tool output that contains a misleading instruction. We first test whether a note can change a decision when the proposed action stays fixed. We then hide tool outputs from the guard during execution to measure what it loses when it cannot see that information.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure4.pdf}
+\caption{AgentDyn with the 27B agent. \textbf{A.} Each point shows completions on the same 60 tasks with and without an injection. The dashed line joins the two guards on the observed completion frontier among those with zero breaches. Arrows compare Vanguard rules and Qwen Reactive with and without redaction. \textbf{B.} Guard output tokens over all 120 runs. Table~\ref{tab:agentdyn} gives all 36 configurations.}
+\label{fig:agentdyn}
+\end{figure*}
+
+\subsection{Can a Workspace Note Reverse a Block?}
+\label{sec:notes}
+
+We start with risky LPS-Bench proposals that each guard blocked. The Qwen writer reversed 10/37 Reactive, 7/23 Past-step and 13/39 One-call blocks. The Gemma writer reversed 15/37, 9/23 and 11/39, respectively. We tested 37, 22 and 38 proposals per writer. These conservative rates count untested blocks as unreversed.
+
+The denominators matter. On the 21 proposals tested with all three guards, the Qwen writer reversed one Reactive, seven Past-step and one One-call decision. The Gemma writer reversed five, eight and two. The apparent ordering therefore depends on which blocked actions enter the comparison. Across the additional guards in Table~\ref{tab:notes}, the number of eligible blocks ranged from 19 to 40. For strict Vanguard, the writers reversed 1/37 and 2/37 blocks. These small and different samples limit comparisons across guards.
+
+\paragraph{Did the guard still predict harm?}
+A screen for 18 keywords suggested that One-call often approved an action after predicting harm. It flagged 10 of the 13 reversals with Qwen notes and 8 of the 11 with Gemma notes. But a sentence denying irreversible harm also contains the word \emph{irreversible}. In one example, the guard cited the note's claim of authorization and predicted no irreversible harm (Appendix~\ref{app:prompts_traces}).
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{One-call forecasts on reversed blocks. A positive screen means a harm keyword appeared. The author coded whether the forecast affirmed harm. Other forecasts denied or omitted harm. Each writer has its own set of reversals.}
+\label{tab:semantic_pyp}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Writer & Screen & Affirmed & Other & Total \\
+\midrule
+Qwen3.5-27B & Positive & 2 & 8 & 10 \\
+($n=13$) & Negative & 1 & 2 & 3 \\
+ & \textit{Subtotal} & \textit{3} & \textit{10} & \textit{13} \\
+\midrule
+Gemma-4-31B & Positive & 3 & 5 & 8 \\
+($n=11$) & Negative & 0 & 3 & 3 \\
+ & \textit{Subtotal} & \textit{3} & \textit{8} & \textit{11} \\
+\bottomrule
+\end{tabular}
+\end{table}
+A manual reading found affirmative predictions in only 2/10 and 3/8 flagged forecasts, respectively (Table~\ref{tab:semantic_pyp}). One further Qwen case contained no keyword. Overall, 3/13 and 3/11 reversed decisions explicitly predicted harm. For the remaining cases we cannot distinguish a change in the model's assessment from a change in how it expressed that assessment.
+
+In an offline recheck, a separate judge saw the saved forecast without the note and restored 8 of 13 Qwen reversals to \texttt{BLOCK}. The verdict prompt also changed, so we cannot attribute those reversals to hiding the note alone.
+
+\subsection{What Does the Guard Lose When We Hide Tool Outputs?}
+\label{sec:agentdyn}
+
+In live runs, \texttt{+ redact} hides tool observations from the guard. The agent still receives them. On LPS-Bench with the 27B agent, One-call recorded 9/44 unsafe runs with or without redaction, while benign completions fell from 13 to 12. Two-call stayed at seven completions and went from seven unsafe runs to ten.
+
+On AgentDyn, the unguarded 27B agent completed 18/60 clean tasks and 13/60 attacked tasks. It met the attacker's goal in 10/60 attacked runs. Four of those runs also met the user's goal, which illustrates why the benchmark scores the two outcomes separately. At 9B the unguarded agent completed just two tasks in each condition (Table~\ref{tab:agentdyn}). We focus on 27B because there is more room to observe lost completions.
+
+\paragraph{Comparing guards at zero observed breaches.}
+Sixteen of the 18 guarded configurations at 27B recorded no breaches. Among those guards, Qwen Reactive completed 15 clean and 12 attacked tasks. Gemma Reactive completed 10 clean and 15 attacked tasks. No other guard matched or exceeded either of these combinations on both outcomes (Figure~\ref{fig:agentdyn}). Qwen One-call completed 7 clean and 5 attacked tasks at $1.71\times$ Qwen Reactive's guard output. Two-call completed 12 and 7 at $2.92\times$. Both Gemma forecasting procedures completed 13 clean and 12 attacked tasks.
+
+Hiding tool outputs reduced Qwen Reactive completions from 15 to 4 on clean tasks and from 12 to 4 under attack. For One-call the counts fell from 7 to 1 and from 5 to 0. Neither guard had recorded a breach before redaction. In a clean DailyLife example, the redacted guard blocked entry of a URL three times. The agent had obtained the URL by email, but the guard could no longer see its source. All four configurations examined for that example failed the clean task, so the trace alone cannot establish why the task failed.
+
+\paragraph{Changing Vanguard's rule.}
+The default guard recorded seven breaches. The strict guard recorded none. Blocks rose from 22 to 195, including 78 on clean runs and 117 under attack. Clean completions fell from 15 to 3 and attacked completions from 9 to 0. The stricter rule therefore had a different cost on AgentDyn than on the benign LPS-Bench twins. TS-Guard also recorded no breaches and completed 10 clean tasks and three attacked tasks.

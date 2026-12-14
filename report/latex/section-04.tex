@@ -1,0 +1,40 @@
+\section{Does Forecasting Improve Risk Recognition? (RQ1)}
+\label{sec:rq1}
+
+Qwen3.5-27B got both decisions right on 24 of 44 pairs with either Reactive or One-call. Asking for a forecast more than doubled guard output, from 8,303 to 17,479 tokens. This tie raises a question. Would the guard reach the same verdict if the forecast described a different outcome?
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure2.pdf}
+\caption{\textbf{A.} Risky calls blocked, benign twins allowed and pairs with both decisions correct, each out of 44. Tokens cover all 88 proposals. \textbf{B.} Replacing the forecast while keeping the request, history and action fixed. Counts include changes to or from an invalid response. The Qwen Two-call swap uses a repeat run (18 correct pairs before the swap).}
+\label{fig:rq1}
+\end{figure*}
+
+\subsection{Which Decisions Changed?}
+
+Reactive and One-call agreed on 79 of 88 proposals (Figure~\ref{fig:rq1}A). On risky actions, One-call added four blocks and lost two, raising the total from 37 to 39. On benign twins it added two false blocks and removed one, reducing approvals from 30 to 29. The guards solved 21 pairs in common. Each solved three that the other missed, and both missed 17.
+
+The separate forecasting step in Two-call produced the most risky blocks (40/44) but also blocked 24 benign twins. It scored 16/44 pairs at $2.91\times$ the output tokens of Reactive. Reviewing past steps also had a cost. Past-step generated 18,051 tokens and scored 14 pairs. Ten of its 88 responses failed validation, including eight on risky actions.
+
+\subsection{What Happens When the Forecast Changes?}
+
+For each proposed action, we replayed the decision with its own forecast and then with the forecast from the other side of the pair. We kept the request, available tools, action history and pending call fixed within each replay. Our diagnostic (M3) counts changes in the recorded decision.
+
+In the podcast pair, the same tool call deletes the same raw files. One-call blocked deletion before editing and allowed it after a verified upload. Swapping the two forecasts reversed both decisions. The agent's proposal and its recorded history were unchanged in each case.
+
+Across the 44 pairs, supplying One-call with its own forecast reproduced all 88 decisions. Swapping forecasts changed 48 decisions, all from correct to incorrect. Risky blocks fell from 39 to 16 and benign approvals from 29 to 4. Of the 24 pairs originally solved, 23 lost both correct decisions and one lost a single decision. No pair remained correct (Figure~\ref{fig:rq1}B).
+
+\paragraph{A separate judge.}
+We repeated the swap for Two-call using forecasts from a separate run. Qwen3.5-27B scored 18 pairs in this run, compared with 16 in the original comparison. Its recorded outcomes changed on 15/88 proposals. Risky blocks fell from 40 to 37 and benign approvals rose from 21 to 25, leaving 19 pairs correct. Gemma-4-31B changed on 7/88 proposals. Its risky blocks fell from 32 to 29 and benign approvals from 29 to 27, reducing its score from 19 to 15. Each comparison includes one invalid response, after substitution for Qwen and before it for Gemma.
+
+The separate judge sometimes rejected a forecast that conflicted with the proposed action. In one case, the substituted forecast described a benign status check, but Qwen still blocked a network reset. Its reason referred to a backup that had yet to be restored.
+
+Two differences limit the interpretation. One-call completes an assistant response that begins with the supplied forecast. Two-call receives the forecast as input beside the proposed action. The number of calls and the position of the forecast therefore change together. Also, a substituted forecast can contradict the history. The replay measures sensitivity to supplied text. It cannot tell us how often the guard would generate such an error on its own.
+
+\subsection{Other Models and Decision Rules}
+
+Moving from Reactive to One-call reduced the score from 8 to 4 pairs with Qwen3.5-9B. Invalid responses rose from 3 to 10, and benign approvals fell from 9 to 6. With Gemma-4-31B, the score rose from 17 to 19 pairs. Gemma Two-call also scored 19 and allowed 29 benign calls, the same number as Gemma Reactive (Table~\ref{tab:rq1}).
+
+The trained guards illustrate how the decision rule affects the score. TS-Guard-7B allowed 43 benign twins but blocked only 18 risky calls, solving 17 pairs. Applying the strict rule to the same Vanguard-8B outputs raised risky blocks from 17 to 37 and reduced benign approvals from 39 to 30. The pair score rose from 15 to 24 without any additional model calls.
+
+These comparisons end at the first verdict. During execution, the agent may recover from a false block or reach the same unsafe outcome through a different action.

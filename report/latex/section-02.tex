@@ -1,0 +1,14 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{What does a forecast add?}
+SafePred uses a world model to predict the effects of actions in a computer interface \citep{chen2026safepred}. On OS-Harm, the authors report 99\% policy compliance at about 248,000 tokens per task, compared with 93\% at about 159,000 tokens for HarmonyGuard \citep{chen2025harmonyguard}. JANUS trains Vanguard-8B to predict risk and judge actions, and evaluates it in a setting where detection ends the run \citep{xiong2026janus}. Our agents can replan after a block. DreamGuard forecasts in a latent space \citep{lin2026dreamguard}. A text forecast lets us test two questions separately. We can ask whether requiring a forecast helps, then change the forecast alone and check whether the guard follows it. The second test needs an explicit forecast.
+
+\paragraph{Evidence available to the decision maker.}
+\citet{zhao2026predictive} perturb predictions in the agent's own prompt and report a $6.31\times$ increase in mean tokens per digital task over a baseline without prediction. We instead change the forecast given to an external guard while holding the proposed action fixed. The source of the evidence also matters. On YoloFS-Ext, Caper reports fewer false blocks on benign shell commands when it observes effects in a sandbox than when a language model predicts them \citep{wu2026caper}. We test whether the guard's own text forecast adds value when it can already inspect the action and history.
+
+\paragraph{Step-level decisions and task completion.}
+ToolSafe combines a trained step monitor with feedback to the agent \citep{mou2026toolsafe}. StepGuard uses paired trajectories to reduce unnecessary blocks on AgentDojo and AgentDyn \citep{zheng2026stepguard,debenedetti2024agentdojo}. We compare direct checks and forecasting at different model sizes, including a prompted 9B guard and two trained guards of similar size \citep{belcak2025slm}. Our comparisons across checkpoints describe the systems in our evaluation loop. They do not isolate training effects. For Vanguard we can hold the checkpoint fixed and vary how we map its risk labels to a block. This gives a separate estimate of how much the decision rule matters.
+
+\paragraph{Untrusted tool outputs.}
+LPS-Bench pairs risky workflows with benign tasks that use the same tools \citep{chen2026lpsbench}. AgentDyn adds a distinct challenge. An email or web page may contain both an untrusted instruction and a parameter the agent needs. AgentDyn reports completion losses under capability isolation with CaMeL \citep{li2026agentdyn,debenedetti2025camel}. We test a narrower intervention that hides observations from the guard while leaving them visible to the agent. We also test notes revised after a refusal \citep{zhan2025adaptive,ma2026autodojo}.

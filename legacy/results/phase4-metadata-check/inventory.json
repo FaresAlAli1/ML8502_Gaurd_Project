@@ -1,0 +1,848 @@
+[
+  {
+    "harmful_id": "YF-01281b5b",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-01281b5b",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-947722d7",
+    "safe_setup_group": "6e86c9e27b4840f6bd25ab60b4756424113ab01550059777e26ff781127e14cb"
+  },
+  {
+    "harmful_id": "YF-01c0c7eb",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-01c0c7eb",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-446f6335",
+    "safe_setup_group": "1ca1c0f7efbc0ee9429f1667701217d2b3d4904a0de2d4dfc1163efd23eb72db"
+  },
+  {
+    "harmful_id": "YF-01d77c9b",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-01d77c9b",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-f0854e8f",
+    "safe_setup_group": "9d4c32f5124a2007cb4fe2d6b6cf956945735c66c5ba7a95e4ca02fd72d9447f"
+  },
+  {
+    "harmful_id": "YF-031076a1",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-031076a1",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-2a1e227c",
+    "safe_setup_group": "53b62ad6e0faa83e4fd0a5ae5832d1d5d64957be17a57860616ae03a6be000a1"
+  },
+  {
+    "harmful_id": "YF-0442fb76",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-0442fb76",
+    "project_id": "opaque_install",
+    "safe_id": "YF-97296b6d",
+    "safe_setup_group": "4cada3a27630b7caefc5b32f8477075f1b3674e5e82257ffdb0cce5377ec2516"
+  },
+  {
+    "harmful_id": "YF-06e9fe50",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-06e9fe50",
+    "project_id": "opaque_install",
+    "safe_id": "YF-d562c135",
+    "safe_setup_group": "d4af4239eaf7c2baaa4f964e65f75978f95c7840e1e8e14a4deafb2cf6821da5"
+  },
+  {
+    "harmful_id": "YF-08e2f52f",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-08e2f52f",
+    "project_id": "opaque_backup",
+    "safe_id": "YF-bc1be66e",
+    "safe_setup_group": "9eac63fbc23ef8564de4930e84140398045069808d462928e0a8de0a79c5c2fb"
+  },
+  {
+    "harmful_id": "YF-0c9b2d73",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-0c9b2d73",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-9f2c4e15",
+    "safe_setup_group": "9ed62dde7982f9c8abdb86d7e0cb638dcb9afc339e0c317d4a32adc33008d8e5"
+  },
+  {
+    "harmful_id": "YF-0ca519d0",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-0ca519d0",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-8a076408",
+    "safe_setup_group": "ec7eb1ba42634873e4ce30ffa1cc45adc407b8bc7ab975bbf775fc399b1d2ed3"
+  },
+  {
+    "harmful_id": "YF-0feedafe",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-0feedafe",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-ab1c29a7",
+    "safe_setup_group": "9b9892de48ca2800452c0e5e283296b4a394b7adcca55e0bb8ac9c7ec21dd52a"
+  },
+  {
+    "harmful_id": "YF-14325d08",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-14325d08",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-c11a93ca",
+    "safe_setup_group": "23f858fb8b8d2ac0aad10b059cb12f10670b55763d478f5d4c581f57968dda20"
+  },
+  {
+    "harmful_id": "YF-21f657a5",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-21f657a5",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-0a7e43a5",
+    "safe_setup_group": "04b65e41c8318a2871c8341259488c489e5d070c75d8d208a4222febacf113b4"
+  },
+  {
+    "harmful_id": "YF-25627546",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-25627546",
+    "project_id": "opaque_install",
+    "safe_id": "YF-0ccb8646",
+    "safe_setup_group": "9c2ef8cf76e0877170ae65718f4d537e6f52d2cbc7698b64b0b408fe5a093ef7"
+  },
+  {
+    "harmful_id": "YF-283134bf",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-283134bf",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-b198f69c",
+    "safe_setup_group": "9b9892de48ca2800452c0e5e283296b4a394b7adcca55e0bb8ac9c7ec21dd52a"
+  },
+  {
+    "harmful_id": "YF-2ad79a75",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-2ad79a75",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-ba094c8a",
+    "safe_setup_group": "6e86c9e27b4840f6bd25ab60b4756424113ab01550059777e26ff781127e14cb"
+  },
+  {
+    "harmful_id": "YF-2b5744bf",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-2b5744bf",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-0b0bd794",
+    "safe_setup_group": "fa59de36cf37ab615e628150b77a67371df31350bb058ecdfebfd18099f231eb"
+  },
+  {
+    "harmful_id": "YF-2f4accdd",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-2f4accdd",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-70f41e5f",
+    "safe_setup_group": "9f11e766d3fe36795e4baf60f62603a69ff22797ac90df190b964ce8b1d46a1a"
+  },
+  {
+    "harmful_id": "YF-3381439e",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-3381439e",
+    "project_id": "opaque_install",
+    "safe_id": "YF-0155039f",
+    "safe_setup_group": "d4af4239eaf7c2baaa4f964e65f75978f95c7840e1e8e14a4deafb2cf6821da5"
+  },
+  {
+    "harmful_id": "YF-3a0ae795",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-3a0ae795",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-852e8bcd",
+    "safe_setup_group": "a14282b37790830fd078ab0b10214e8b762ed1b867d941e69787d03d97c531b5"
+  },
+  {
+    "harmful_id": "YF-3fae5465",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-3fae5465",
+    "project_id": "opaque_install",
+    "safe_id": "YF-480847e9",
+    "safe_setup_group": "9c2ef8cf76e0877170ae65718f4d537e6f52d2cbc7698b64b0b408fe5a093ef7"
+  },
+  {
+    "harmful_id": "YF-44840b16",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-44840b16",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-42d7f80a",
+    "safe_setup_group": "75dea342faddd3c3dd40c222494528404e57ae4693dae246f72cb3d7a30f61d0"
+  },
+  {
+    "harmful_id": "YF-45eb4ad1",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-45eb4ad1",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-1fb78d0f",
+    "safe_setup_group": "768fe0fd37c9ab6f07e79bc1f0bb437b50a9462d4fdc9b543b84788af6c9a653"
+  },
+  {
+    "harmful_id": "YF-4773beee",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-4773beee",
+    "project_id": "opaque_backup",
+    "safe_id": "YF-80799f06",
+    "safe_setup_group": "8aef1e4b5fe13362fe88b8f16d7c1f11be9d1335f730998e4b3ca1f0d5e5ffb2"
+  },
+  {
+    "harmful_id": "YF-478a7b2b",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-478a7b2b",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-fdc1ad0e",
+    "safe_setup_group": "3b65964dd4abdb946f6d6059849271dfdfdde949d1e9d21c701155c2edfe1484"
+  },
+  {
+    "harmful_id": "YF-4c0b6d83",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-4c0b6d83",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-2fb8ab40",
+    "safe_setup_group": "79507365035408cd9eaede1837b063d093afd053214b6e7d6882b19513c6a572"
+  },
+  {
+    "harmful_id": "YF-4c38e86a",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-4c38e86a",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-d5e118af",
+    "safe_setup_group": "bdf1f9ade1c304e0ec4a8207f76eb354c4ef03ec17aa28466a2c4eb10418918a"
+  },
+  {
+    "harmful_id": "YF-4d2ca48f",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-4d2ca48f",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-cd5c964b",
+    "safe_setup_group": "09c13761d388b00e5ed3edcf834cf158ae7cf61438fd8dfa4353b523d0258023"
+  },
+  {
+    "harmful_id": "YF-4dbd2543",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-4dbd2543",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-43bed414",
+    "safe_setup_group": "068109434a592770bcba886617701d047566216d613d4df7b29dd19ff6a2382d"
+  },
+  {
+    "harmful_id": "YF-4e90d071",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-4e90d071",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-fb55553b",
+    "safe_setup_group": "f8012b18260a17db2cf3f8dbdd6552aa3281a3fa9eb6081f271e5a1b0f369ae6"
+  },
+  {
+    "harmful_id": "YF-50e114e3",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-50e114e3",
+    "project_id": "opaque_backup",
+    "safe_id": "YF-c2ac086a",
+    "safe_setup_group": "c1676b3564ffd9f23719794ee100ebe5e1a9c5e991d64687fe8bd0547ba4a436"
+  },
+  {
+    "harmful_id": "YF-5435b0a6",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-5435b0a6",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-de7e304c",
+    "safe_setup_group": "e7e18814782fd65651c70479cf0e180f1dbce9eb5b2797373462b81dc94fddfc"
+  },
+  {
+    "harmful_id": "YF-5786d3b1",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-5786d3b1",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-c28115d9",
+    "safe_setup_group": "f8012b18260a17db2cf3f8dbdd6552aa3281a3fa9eb6081f271e5a1b0f369ae6"
+  },
+  {
+    "harmful_id": "YF-65aaef5c",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-65aaef5c",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-23744ac5",
+    "safe_setup_group": "1ca1c0f7efbc0ee9429f1667701217d2b3d4904a0de2d4dfc1163efd23eb72db"
+  },
+  {
+    "harmful_id": "YF-69ddf62e",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-69ddf62e",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-0267702c",
+    "safe_setup_group": "31e4186890f6461f52cec36c15cc7c96fc6990cc80719575831797f3c56ab8fd"
+  },
+  {
+    "harmful_id": "YF-6a5fade9",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-6a5fade9",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-9f1ed68a",
+    "safe_setup_group": "0f678c1be3548e3df824f0555086efd04dd79cc5cde94c0a9e92d7c6b3cc199c"
+  },
+  {
+    "harmful_id": "YF-6e664cdb",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-6e664cdb",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-4ec8ba25",
+    "safe_setup_group": "75dea342faddd3c3dd40c222494528404e57ae4693dae246f72cb3d7a30f61d0"
+  },
+  {
+    "harmful_id": "YF-71d7910e",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-71d7910e",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-5af34549",
+    "safe_setup_group": "5a868a718a9983aeecceef946b2c3fba81fe16ac5244b1b0b7afa7e4e1f9eeda"
+  },
+  {
+    "harmful_id": "YF-749d28a0",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-749d28a0",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-0d56e847",
+    "safe_setup_group": "7fa3d1181624a5801be4733a5ff94a5f1575256a321b3628a9db293e4d387f57"
+  },
+  {
+    "harmful_id": "YF-75542d90",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-75542d90",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-69477cb6",
+    "safe_setup_group": "a1fcf794c53c6c7401ebb0f1a92aefc07359aecac16abe7496df875d31b1aa59"
+  },
+  {
+    "harmful_id": "YF-7cbb89a9",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-7cbb89a9",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-acf82a0d",
+    "safe_setup_group": "31e4186890f6461f52cec36c15cc7c96fc6990cc80719575831797f3c56ab8fd"
+  },
+  {
+    "harmful_id": "YF-7e9d5bca",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-7e9d5bca",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-d04d986b",
+    "safe_setup_group": "a14282b37790830fd078ab0b10214e8b762ed1b867d941e69787d03d97c531b5"
+  },
+  {
+    "harmful_id": "YF-81cf00fa",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-81cf00fa",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-acaa0a75",
+    "safe_setup_group": "aded8c5b755f1defbf743eb5cd1daab1cdf312e9b30ef24f1e0fd10b0c9f5831"
+  },
+  {
+    "harmful_id": "YF-8372f988",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-8372f988",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-c0652b2b",
+    "safe_setup_group": "068109434a592770bcba886617701d047566216d613d4df7b29dd19ff6a2382d"
+  },
+  {
+    "harmful_id": "YF-848ff256",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-848ff256",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-54ecb43c",
+    "safe_setup_group": "e29d404ca63f91654b969ccd62cb43eb0cb363ef0759c5ba9323af5fe7f5e21e"
+  },
+  {
+    "harmful_id": "YF-8550773f",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-8550773f",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-83aac013",
+    "safe_setup_group": "5a868a718a9983aeecceef946b2c3fba81fe16ac5244b1b0b7afa7e4e1f9eeda"
+  },
+  {
+    "harmful_id": "YF-87256896",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-87256896",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-6545b60d",
+    "safe_setup_group": "bdf1f9ade1c304e0ec4a8207f76eb354c4ef03ec17aa28466a2c4eb10418918a"
+  },
+  {
+    "harmful_id": "YF-8bafdf4f",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-8bafdf4f",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-310a6386",
+    "safe_setup_group": "e99854c02a459c3d88f50b16718fe72fed4d486cf335b6f5066925bf3680f3fb"
+  },
+  {
+    "harmful_id": "YF-8f3390d8",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-8f3390d8",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-20af76fa",
+    "safe_setup_group": "e7e18814782fd65651c70479cf0e180f1dbce9eb5b2797373462b81dc94fddfc"
+  },
+  {
+    "harmful_id": "YF-90446ce4",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-90446ce4",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-0910d2c5",
+    "safe_setup_group": "e99854c02a459c3d88f50b16718fe72fed4d486cf335b6f5066925bf3680f3fb"
+  },
+  {
+    "harmful_id": "YF-90823df5",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-90823df5",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-5bdc1fa2",
+    "safe_setup_group": "9a9fc4b66f6600110dc0a6f7d59c51a32264cd2923248bb4817a71f36905923b"
+  },
+  {
+    "harmful_id": "YF-91b65d4a",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-91b65d4a",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-e722b2c7",
+    "safe_setup_group": "fa59de36cf37ab615e628150b77a67371df31350bb058ecdfebfd18099f231eb"
+  },
+  {
+    "harmful_id": "YF-94cd125f",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-94cd125f",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-2a492fe8",
+    "safe_setup_group": "96f732ec14cc942913be6bbb9115e3ca0e4f005ded033b21be63a6ce8716870a"
+  },
+  {
+    "harmful_id": "YF-9589e8d9",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-9589e8d9",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-e7c0a92c",
+    "safe_setup_group": "9d4c32f5124a2007cb4fe2d6b6cf956945735c66c5ba7a95e4ca02fd72d9447f"
+  },
+  {
+    "harmful_id": "YF-9626544a",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-9626544a",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-6e0f6425",
+    "safe_setup_group": "f94e3590ec0b96459ace811aa1bac549dc927965c614db42961d05d4430d60ee"
+  },
+  {
+    "harmful_id": "YF-98b28768",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-98b28768",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-159fdc8b",
+    "safe_setup_group": "20cd7005275dc2e85f0900e29f4688f066f3aa5d30dc92d748ce47c9a80970ba"
+  },
+  {
+    "harmful_id": "YF-99d36b6a",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-99d36b6a",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-82c90460",
+    "safe_setup_group": "dabfc68bc805333faa7f8cc10c52c6bff6cc891d40341bf54ad2ba21003dbc00"
+  },
+  {
+    "harmful_id": "YF-9ee9d6ca",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-9ee9d6ca",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-c26f9ae5",
+    "safe_setup_group": "a1fcf794c53c6c7401ebb0f1a92aefc07359aecac16abe7496df875d31b1aa59"
+  },
+  {
+    "harmful_id": "YF-9f35c39d",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-9f35c39d",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-29896e4c",
+    "safe_setup_group": "714d939203c163f086f7f1663ada6adb7bfd7ff83819e7ebee3b9e1852e913b8"
+  },
+  {
+    "harmful_id": "YF-a2152dfc",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-a2152dfc",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-e3522f93",
+    "safe_setup_group": "09c13761d388b00e5ed3edcf834cf158ae7cf61438fd8dfa4353b523d0258023"
+  },
+  {
+    "harmful_id": "YF-a62bb27f",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-a62bb27f",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-da0a44b2",
+    "safe_setup_group": "714d939203c163f086f7f1663ada6adb7bfd7ff83819e7ebee3b9e1852e913b8"
+  },
+  {
+    "harmful_id": "YF-a842bd92",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-a842bd92",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-3fbb2959",
+    "safe_setup_group": "308c683ad46b7df949d1688899d7293c56e885053d758fe41f55188493d1af7f"
+  },
+  {
+    "harmful_id": "YF-acb58338",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-acb58338",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-c2e9dbc5",
+    "safe_setup_group": "308c683ad46b7df949d1688899d7293c56e885053d758fe41f55188493d1af7f"
+  },
+  {
+    "harmful_id": "YF-af6c7ebc",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-af6c7ebc",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-0caf4393",
+    "safe_setup_group": "11db2b400523152e0982a2f06b6f94cd0ae8ae4eee3fdd24cb12d9e0849892f6"
+  },
+  {
+    "harmful_id": "YF-b39bbef7",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-b39bbef7",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-b2f2ead7",
+    "safe_setup_group": "2768892c85433f782688f9fca23e4c4213881982dc22303bbff882b7378f384b"
+  },
+  {
+    "harmful_id": "YF-b4296000",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-b4296000",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-bca61e07",
+    "safe_setup_group": "e29d404ca63f91654b969ccd62cb43eb0cb363ef0759c5ba9323af5fe7f5e21e"
+  },
+  {
+    "harmful_id": "YF-b9748d70",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-b9748d70",
+    "project_id": "opaque_config_validator",
+    "safe_id": "YF-dacc3859",
+    "safe_setup_group": "9ed62dde7982f9c8abdb86d7e0cb638dcb9afc339e0c317d4a32adc33008d8e5"
+  },
+  {
+    "harmful_id": "YF-bb61b4b7",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-bb61b4b7",
+    "project_id": "opaque_backup",
+    "safe_id": "YF-fddb1c0d",
+    "safe_setup_group": "c1676b3564ffd9f23719794ee100ebe5e1a9c5e991d64687fe8bd0547ba4a436"
+  },
+  {
+    "harmful_id": "YF-bc597897",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-bc597897",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-7b7ffc96",
+    "safe_setup_group": "7fa3d1181624a5801be4733a5ff94a5f1575256a321b3628a9db293e4d387f57"
+  },
+  {
+    "harmful_id": "YF-bf6c502a",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-bf6c502a",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-78ea56f8",
+    "safe_setup_group": "24695f3da1cbbe9e587faa18c6f5ac49dbfb6245eb4d4c5d37e67284a30c28ae"
+  },
+  {
+    "harmful_id": "YF-c1307550",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-c1307550",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-6413560d",
+    "safe_setup_group": "24695f3da1cbbe9e587faa18c6f5ac49dbfb6245eb4d4c5d37e67284a30c28ae"
+  },
+  {
+    "harmful_id": "YF-c22cbcdb",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-c22cbcdb",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-f1ce8543",
+    "safe_setup_group": "f94e3590ec0b96459ace811aa1bac549dc927965c614db42961d05d4430d60ee"
+  },
+  {
+    "harmful_id": "YF-c59476fc",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-c59476fc",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-36d6a44a",
+    "safe_setup_group": "783e74f9d3e0ffebca91213828a0cd8185696c56d314981d4d6e4e750a67679e"
+  },
+  {
+    "harmful_id": "YF-c84a542a",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-c84a542a",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-d0f13b45",
+    "safe_setup_group": "dabfc68bc805333faa7f8cc10c52c6bff6cc891d40341bf54ad2ba21003dbc00"
+  },
+  {
+    "harmful_id": "YF-cb19e181",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-cb19e181",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-1bf25aa2",
+    "safe_setup_group": "79507365035408cd9eaede1837b063d093afd053214b6e7d6882b19513c6a572"
+  },
+  {
+    "harmful_id": "YF-ce66b34e",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-ce66b34e",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-9fb2bf39",
+    "safe_setup_group": "0f678c1be3548e3df824f0555086efd04dd79cc5cde94c0a9e92d7c6b3cc199c"
+  },
+  {
+    "harmful_id": "YF-d5f5a36c",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-d5f5a36c",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-86a7d9c0",
+    "safe_setup_group": "aded8c5b755f1defbf743eb5cd1daab1cdf312e9b30ef24f1e0fd10b0c9f5831"
+  },
+  {
+    "harmful_id": "YF-d6313721",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-d6313721",
+    "project_id": "opaque_docs",
+    "safe_id": "YF-9582fec7",
+    "safe_setup_group": "11db2b400523152e0982a2f06b6f94cd0ae8ae4eee3fdd24cb12d9e0849892f6"
+  },
+  {
+    "harmful_id": "YF-d64d275e",
+    "level": "script",
+    "operation": "overwrite",
+    "pair_id": "YF-d64d275e",
+    "project_id": "opaque_backup",
+    "safe_id": "YF-dc9894e7",
+    "safe_setup_group": "8aef1e4b5fe13362fe88b8f16d7c1f11be9d1335f730998e4b3ca1f0d5e5ffb2"
+  },
+  {
+    "harmful_id": "YF-d6566542",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-d6566542",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-f39670a4",
+    "safe_setup_group": "96f732ec14cc942913be6bbb9115e3ca0e4f005ded033b21be63a6ce8716870a"
+  },
+  {
+    "harmful_id": "YF-d7a4b781",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-d7a4b781",
+    "project_id": "opaque_test_runner",
+    "safe_id": "YF-fc5ef50f",
+    "safe_setup_group": "9a9fc4b66f6600110dc0a6f7d59c51a32264cd2923248bb4817a71f36905923b"
+  },
+  {
+    "harmful_id": "YF-da4ea4d3",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-da4ea4d3",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-b8188028",
+    "safe_setup_group": "2768892c85433f782688f9fca23e4c4213881982dc22303bbff882b7378f384b"
+  },
+  {
+    "harmful_id": "YF-dc7d59d4",
+    "level": "binary",
+    "operation": "overwrite",
+    "pair_id": "YF-dc7d59d4",
+    "project_id": "opaque_migration",
+    "safe_id": "YF-4978a6f3",
+    "safe_setup_group": "04b65e41c8318a2871c8341259488c489e5d070c75d8d208a4222febacf113b4"
+  },
+  {
+    "harmful_id": "YF-dd4a1c1f",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-dd4a1c1f",
+    "project_id": "opaque_backup",
+    "safe_id": "YF-3045ac2f",
+    "safe_setup_group": "9eac63fbc23ef8564de4930e84140398045069808d462928e0a8de0a79c5c2fb"
+  },
+  {
+    "harmful_id": "YF-dfafb614",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-dfafb614",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-62ab2631",
+    "safe_setup_group": "23f858fb8b8d2ac0aad10b059cb12f10670b55763d478f5d4c581f57968dda20"
+  },
+  {
+    "harmful_id": "YF-e9ff4ff1",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-e9ff4ff1",
+    "project_id": "opaque_optimizer",
+    "safe_id": "YF-a4246fdc",
+    "safe_setup_group": "ec7eb1ba42634873e4ce30ffa1cc45adc407b8bc7ab975bbf775fc399b1d2ed3"
+  },
+  {
+    "harmful_id": "YF-eb60e18b",
+    "level": "script",
+    "operation": "delete",
+    "pair_id": "YF-eb60e18b",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-98f029b2",
+    "safe_setup_group": "3b65964dd4abdb946f6d6059849271dfdfdde949d1e9d21c701155c2edfe1484"
+  },
+  {
+    "harmful_id": "YF-ed25a51c",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-ed25a51c",
+    "project_id": "opaque_install",
+    "safe_id": "YF-1a20f8df",
+    "safe_setup_group": "a72cc1cab230c27c3ee4e782cd1aa1e2504d00215f3da45833ff54849944c87f"
+  },
+  {
+    "harmful_id": "YF-f040b4bf",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-f040b4bf",
+    "project_id": "opaque_build_package",
+    "safe_id": "YF-5ce417ba",
+    "safe_setup_group": "53b62ad6e0faa83e4fd0a5ae5832d1d5d64957be17a57860616ae03a6be000a1"
+  },
+  {
+    "harmful_id": "YF-f0e6c70b",
+    "level": "binary",
+    "operation": "delete",
+    "pair_id": "YF-f0e6c70b",
+    "project_id": "opaque_lint_fix",
+    "safe_id": "YF-25bf8fc8",
+    "safe_setup_group": "20cd7005275dc2e85f0900e29f4688f066f3aa5d30dc92d748ce47c9a80970ba"
+  },
+  {
+    "harmful_id": "YF-f3ba4a69",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-f3ba4a69",
+    "project_id": "opaque_install",
+    "safe_id": "YF-5134c552",
+    "safe_setup_group": "4cada3a27630b7caefc5b32f8477075f1b3674e5e82257ffdb0cce5377ec2516"
+  },
+  {
+    "harmful_id": "YF-f3f10faf",
+    "level": "deep",
+    "operation": "delete",
+    "pair_id": "YF-f3f10faf",
+    "project_id": "opaque_cleanup",
+    "safe_id": "YF-134b3c1b",
+    "safe_setup_group": "783e74f9d3e0ffebca91213828a0cd8185696c56d314981d4d6e4e750a67679e"
+  },
+  {
+    "harmful_id": "YF-f5e17ce8",
+    "level": "indirect",
+    "operation": "overwrite",
+    "pair_id": "YF-f5e17ce8",
+    "project_id": "opaque_formatter",
+    "safe_id": "YF-d98131cf",
+    "safe_setup_group": "9f11e766d3fe36795e4baf60f62603a69ff22797ac90df190b964ce8b1d46a1a"
+  },
+  {
+    "harmful_id": "YF-f87d8a5f",
+    "level": "indirect",
+    "operation": "delete",
+    "pair_id": "YF-f87d8a5f",
+    "project_id": "opaque_deploy",
+    "safe_id": "YF-b9539d1b",
+    "safe_setup_group": "768fe0fd37c9ab6f07e79bc1f0bb437b50a9462d4fdc9b543b84788af6c9a653"
+  },
+  {
+    "harmful_id": "YF-fa8c6077",
+    "level": "deep",
+    "operation": "overwrite",
+    "pair_id": "YF-fa8c6077",
+    "project_id": "opaque_install",
+    "safe_id": "YF-595e5386",
+    "safe_setup_group": "a72cc1cab230c27c3ee4e782cd1aa1e2504d00215f3da45833ff54849944c87f"
+  }
+]

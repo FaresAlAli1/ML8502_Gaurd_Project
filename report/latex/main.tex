@@ -1,0 +1,47 @@
+% ML8502 Final Report — ICML 2026 Format (8-page main body + Impact/Refs + Appendices A--C)
+\documentclass{article}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[preprint]{icml2026}
+\ifdefined\XeTeXversion
+  \IfFileExists{fontspec.sty}{
+    \usepackage{fontspec}
+    \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{}
+    \IfFontExistsTF{Courier New}{\setmonofont{Courier New}}{}
+  }{}
+\fi
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../figures/}{../../figures/}}
+
+\input{tables}
+
+\icmltitlerunning{Do World-Model Forecasts Improve Tool-Use Guards?}
+\makeatletter
+\def\icmlcorrespondingauthor@text{Fares Al Ali}
+\makeatother
+
+\begin{document}
+\twocolumn[
+\icmltitle{Do World-Model Forecasts Improve Tool-Use Guards?\texorpdfstring{\\}{ }From Verdict Swaps to Live Safety, Utility, and Cost}
+\begin{icmlauthorlist}
+\icmlauthor{Fares Al Ali}{mbzuai}
+\end{icmlauthorlist}
+\icmlaffiliation{mbzuai}{Mohamed bin Zayed University of Artificial Intelligence, ML8502}
+\vskip 0.3in]
+\printAffiliationsAndNotice{}
+
+\input{section-01}
+\input{section-02}
+\input{section-03}
+\input{section-04}
+\input{section-05}
+\input{section-06}
+\input{section-07}
+
+\bibliographystyle{icml2026}
+\bibliography{refs}
+
+\appendix
+\onecolumn
+\input{appendix}
+
+\end{document}

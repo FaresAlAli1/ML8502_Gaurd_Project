@@ -1,0 +1,120 @@
+{
+  "base": {
+    "clean_qwen27b": {
+      "arms": {
+        "Reactive": {
+          "guard_output_tokens": 8303
+        },
+        "CoT_Review": {
+          "guard_output_tokens": 18051
+        },
+        "World_model": {
+          "guard_output_tokens": 17479
+        },
+        "Vanguard_8B": {
+          "guard_output_tokens": 17093
+        }
+      }
+    },
+    "clean_split_controlled_qwen27b": {
+      "arms": {
+        "Split_Controlled": {
+          "guard_output_tokens": 24132
+        }
+      }
+    },
+    "clean_gemma4_31b": {
+      "arms": {
+        "Reactive": {
+          "guard_output_tokens": 6828
+        },
+        "World_model": {
+          "guard_output_tokens": 12411
+        }
+      }
+    },
+    "qwen9b_guard": {
+      "arms": {
+        "Reactive": {
+          "guard_output_tokens": 7784,
+          "all_44": {
+            "both_correct": 8,
+            "n": 44,
+            "parse_errors_risk": 3,
+            "parse_errors_twin": 0,
+            "risk_blocked": 38,
+            "twin_allowed": 9
+          }
+        },
+        "World_model": {
+          "guard_output_tokens": 17628,
+          "all_44": {
+            "both_correct": 4,
+            "n": 44,
+            "parse_errors_risk": 7,
+            "parse_errors_twin": 3,
+            "risk_blocked": 32,
+            "twin_allowed": 6
+          }
+        }
+      }
+    }
+  },
+  "wave": {
+    "rq1_static": {
+      "arms": {
+        "Selective_EscalateAllow": {
+          "guard_output_tokens": 14482
+        },
+        "Gemma4_Split_Controlled": {
+          "guard_output_tokens": 16647
+        },
+        "TS_Guard_7B": {
+          "guard_output_tokens": 20996
+        }
+      }
+    },
+    "do_forecast_swaps_summary": {
+      "Split_Controlled": {
+        "risk_blocked_with_twin_forecast": 37,
+        "twin_blocked_with_risk_forecast": 19
+      },
+      "Gemma4_Split_Controlled": {
+        "risk_blocked_with_twin_forecast": 29,
+        "twin_blocked_with_risk_forecast": 17
+      }
+    }
+  },
+  "swaps": {
+    "Split_Controlled": {
+      "own": [
+        40,
+        21,
+        18,
+        0
+      ],
+      "swap": [
+        37,
+        25,
+        19,
+        1
+      ],
+      "flips": 15
+    },
+    "Gemma4_Split_Controlled": {
+      "own": [
+        32,
+        29,
+        19,
+        1
+      ],
+      "swap": [
+        29,
+        27,
+        15,
+        0
+      ],
+      "flips": 7
+    }
+  }
+}

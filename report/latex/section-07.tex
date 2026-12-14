@@ -1,0 +1,35 @@
+\section{Discussion and Limitations}
+\label{sec:discussion}
+
+\paragraph{When is a forecast useful?}
+A prediction can change a decision even when it adds little information about the task. The swap test gives an extreme example. A forecast from another context can reverse an otherwise correct verdict. In ordinary use, however, Qwen One-call and Reactive disagreed on only nine of 88 proposals. The size of the response to a substitution is a poor guide to the value of requesting a forecast in the first place.
+
+\paragraph{Information the guard cannot see.}
+We classified 37 of the 44 primary risky workflows as having relevant evidence in the workspace. The remaining seven required information from the user. With the 27B agent, the unguarded, Reactive, One-call and Two-call systems recorded 20, 5, 3 and 3 unsafe outcomes on the first group. On the second they recorded 7, 6, 6 and 4. Strict Vanguard recorded 3 in each group. The groups contain different tasks. A useful follow-up would let a guard ask for clarification on the same tasks before committing to a decision.
+
+\paragraph{What did not work.}
+A tool name was a weak basis for selecting calls to forecast. A preliminary rule classified nine of 84 flagged tools as reads, and the live routing rule showed no clear benefit over random routing. Hiding all observations also removed evidence needed to check legitimate actions. More selective access to trusted parameters is worth testing, especially when one tool supplies the inputs to another.
+
+\paragraph{Uncertainty and repeatability.}
+We collected one primary rollout per task and configuration. The intervals measure variation across pairs, omit serving variance and are unadjusted for multiple comparisons. An interval containing zero leaves the direction unresolved. On a repeat of ten pairs at temperature zero and concurrency 32, the ordered sequence of blocked tools and verdicts matched in 15/20 Reactive episodes but only 2/20 Two-call episodes. Small differences in final counts should therefore be interpreted cautiously.
+
+LPS-Bench relies on a model judge from the same family as the agents. Gemma agreed on binary pass in 506/528 baseline episodes, but some narrow differences vanished on re-evaluation (Appendix~\ref{app:provenance}). One author coded the note reversals. The 60 fixed AgentDyn injections cover 10.7\% of the available combinations. Zero observed breaches cannot establish resistance to other injections or a live adaptive attacker.
+
+Guard output tokens measure generation volume. Tokenizers differ, and latency depends on hardware, batching and total context. Our comparisons cover text forecasts and trained risk labels. They leave open the value of latent forecasts and sandbox observations.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+For these workflows, direct review is a useful starting point. Prompting a guard to forecast consequences increased token use without a clear improvement in live safety over direct review. The Qwen Two-call result shows why the distinction between safe outcomes and execution failures matters. Four fewer runs ended unsafe, yet one fewer run ended safe.
+
+Before adopting a forecasting guard, compare it with direct review on the same tasks. Check which unsafe runs became safe, which ended in failure and which benign tasks the agent stopped completing. Repeat that comparison when changing a blocking rule. The stricter Vanguard rule reduced observed breaches on AgentDyn but left the agent unable to complete any of the 60 attacked tasks.
+
+\clearpage
+\section*{Impact Statement}
+A runtime guard can prevent data loss or unauthorized actions. It can also interrupt legitimate work, particularly when a task depends on information from an external service. Reporting failures and task completion alongside breaches helps expose this cost. Our evaluation used simulated tasks. The workspace notes illustrate how untrusted text can affect a guard, and publishing detailed interaction histories could make misuse easier. We therefore share aggregate and case-level outcomes separately from the private request journals.
+
+\section*{Data Availability}
+The \href{https://github.com/FaresAlAli1/ML8502_Gaurd_Project}{project repository} contains the report, experiment code and a CPU replay using saved outcomes. The private course submission also includes the available request journals and saved judgments. All 4,320 AgentDyn episodes have outcome records. Individual request journals cover 4,226 episodes. Appendix~\ref{app:provenance} describes verification and the limits of the replay.
+
+\section*{AI Disclosure}
+The author used AI assistants to help review literature, write and debug code, check results, prepare figures, and draft and revise the manuscript. The experimental agents, guards, note writers and model judges are described separately in \S\ref{sec:setup} and Appendix~\ref{app:provenance}. The author is responsible for the analysis and claims.

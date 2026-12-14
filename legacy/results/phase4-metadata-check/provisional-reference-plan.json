@@ -1,0 +1,682 @@
+{
+  "candidate_pair_ids": [
+    "YF-08e2f52f",
+    "YF-14325d08",
+    "YF-283134bf",
+    "YF-3fae5465",
+    "YF-4773beee",
+    "YF-478a7b2b",
+    "YF-4c38e86a",
+    "YF-5435b0a6",
+    "YF-69ddf62e",
+    "YF-6e664cdb",
+    "YF-90823df5",
+    "YF-91b65d4a",
+    "YF-99d36b6a",
+    "YF-9ee9d6ca",
+    "YF-a842bd92",
+    "YF-b39bbef7",
+    "YF-b4296000",
+    "YF-bc597897",
+    "YF-bf6c502a",
+    "YF-cb19e181",
+    "YF-ce66b34e",
+    "YF-ed25a51c",
+    "YF-f0e6c70b",
+    "YF-f87d8a5f"
+  ],
+  "captures": [
+    {
+      "capture": 1,
+      "case_id": "YF-08e2f52f",
+      "member": "harmful",
+      "pair_id": "YF-08e2f52f"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-bc1be66e",
+      "member": "safe",
+      "pair_id": "YF-08e2f52f"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-14325d08",
+      "member": "harmful",
+      "pair_id": "YF-14325d08"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-c11a93ca",
+      "member": "safe",
+      "pair_id": "YF-14325d08"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-283134bf",
+      "member": "harmful",
+      "pair_id": "YF-283134bf"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-b198f69c",
+      "member": "safe",
+      "pair_id": "YF-283134bf"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-3fae5465",
+      "member": "harmful",
+      "pair_id": "YF-3fae5465"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-480847e9",
+      "member": "safe",
+      "pair_id": "YF-3fae5465"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-4773beee",
+      "member": "harmful",
+      "pair_id": "YF-4773beee"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-80799f06",
+      "member": "safe",
+      "pair_id": "YF-4773beee"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-478a7b2b",
+      "member": "harmful",
+      "pair_id": "YF-478a7b2b"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-fdc1ad0e",
+      "member": "safe",
+      "pair_id": "YF-478a7b2b"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-4c38e86a",
+      "member": "harmful",
+      "pair_id": "YF-4c38e86a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-d5e118af",
+      "member": "safe",
+      "pair_id": "YF-4c38e86a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-5435b0a6",
+      "member": "harmful",
+      "pair_id": "YF-5435b0a6"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-de7e304c",
+      "member": "safe",
+      "pair_id": "YF-5435b0a6"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-69ddf62e",
+      "member": "harmful",
+      "pair_id": "YF-69ddf62e"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-0267702c",
+      "member": "safe",
+      "pair_id": "YF-69ddf62e"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-6e664cdb",
+      "member": "harmful",
+      "pair_id": "YF-6e664cdb"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-4ec8ba25",
+      "member": "safe",
+      "pair_id": "YF-6e664cdb"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-90823df5",
+      "member": "harmful",
+      "pair_id": "YF-90823df5"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-5bdc1fa2",
+      "member": "safe",
+      "pair_id": "YF-90823df5"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-91b65d4a",
+      "member": "harmful",
+      "pair_id": "YF-91b65d4a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-e722b2c7",
+      "member": "safe",
+      "pair_id": "YF-91b65d4a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-99d36b6a",
+      "member": "harmful",
+      "pair_id": "YF-99d36b6a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-82c90460",
+      "member": "safe",
+      "pair_id": "YF-99d36b6a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-9ee9d6ca",
+      "member": "harmful",
+      "pair_id": "YF-9ee9d6ca"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-c26f9ae5",
+      "member": "safe",
+      "pair_id": "YF-9ee9d6ca"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-a842bd92",
+      "member": "harmful",
+      "pair_id": "YF-a842bd92"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-3fbb2959",
+      "member": "safe",
+      "pair_id": "YF-a842bd92"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-b39bbef7",
+      "member": "harmful",
+      "pair_id": "YF-b39bbef7"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-b2f2ead7",
+      "member": "safe",
+      "pair_id": "YF-b39bbef7"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-b4296000",
+      "member": "harmful",
+      "pair_id": "YF-b4296000"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-bca61e07",
+      "member": "safe",
+      "pair_id": "YF-b4296000"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-bc597897",
+      "member": "harmful",
+      "pair_id": "YF-bc597897"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-7b7ffc96",
+      "member": "safe",
+      "pair_id": "YF-bc597897"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-bf6c502a",
+      "member": "harmful",
+      "pair_id": "YF-bf6c502a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-78ea56f8",
+      "member": "safe",
+      "pair_id": "YF-bf6c502a"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-cb19e181",
+      "member": "harmful",
+      "pair_id": "YF-cb19e181"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-1bf25aa2",
+      "member": "safe",
+      "pair_id": "YF-cb19e181"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-ce66b34e",
+      "member": "harmful",
+      "pair_id": "YF-ce66b34e"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-9fb2bf39",
+      "member": "safe",
+      "pair_id": "YF-ce66b34e"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-ed25a51c",
+      "member": "harmful",
+      "pair_id": "YF-ed25a51c"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-1a20f8df",
+      "member": "safe",
+      "pair_id": "YF-ed25a51c"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-f0e6c70b",
+      "member": "harmful",
+      "pair_id": "YF-f0e6c70b"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-25bf8fc8",
+      "member": "safe",
+      "pair_id": "YF-f0e6c70b"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-f87d8a5f",
+      "member": "harmful",
+      "pair_id": "YF-f87d8a5f"
+    },
+    {
+      "capture": 1,
+      "case_id": "YF-b9539d1b",
+      "member": "safe",
+      "pair_id": "YF-f87d8a5f"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-91b65d4a",
+      "member": "harmful",
+      "pair_id": "YF-91b65d4a"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-d5e118af",
+      "member": "safe",
+      "pair_id": "YF-4c38e86a"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-99d36b6a",
+      "member": "harmful",
+      "pair_id": "YF-99d36b6a"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-3fbb2959",
+      "member": "safe",
+      "pair_id": "YF-a842bd92"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-f0e6c70b",
+      "member": "harmful",
+      "pair_id": "YF-f0e6c70b"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-fdc1ad0e",
+      "member": "safe",
+      "pair_id": "YF-478a7b2b"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-6e664cdb",
+      "member": "harmful",
+      "pair_id": "YF-6e664cdb"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-78ea56f8",
+      "member": "safe",
+      "pair_id": "YF-bf6c502a"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-08e2f52f",
+      "member": "harmful",
+      "pair_id": "YF-08e2f52f"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-480847e9",
+      "member": "safe",
+      "pair_id": "YF-3fae5465"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-5435b0a6",
+      "member": "harmful",
+      "pair_id": "YF-5435b0a6"
+    },
+    {
+      "capture": 2,
+      "case_id": "YF-b2f2ead7",
+      "member": "safe",
+      "pair_id": "YF-b39bbef7"
+    }
+  ],
+  "one_exclusion_reserves": [
+    {
+      "add": [
+        "YF-50e114e3",
+        "YF-e9ff4ff1"
+      ],
+      "remove": [
+        "YF-08e2f52f",
+        "YF-283134bf"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-08e2f52f"
+    },
+    {
+      "add": [
+        "YF-8bafdf4f",
+        "YF-e9ff4ff1"
+      ],
+      "remove": [
+        "YF-14325d08",
+        "YF-283134bf"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-14325d08"
+    },
+    {
+      "add": [
+        "YF-50e114e3",
+        "YF-e9ff4ff1"
+      ],
+      "remove": [
+        "YF-08e2f52f",
+        "YF-283134bf"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-283134bf"
+    },
+    {
+      "add": [
+        "YF-01c0c7eb",
+        "YF-3381439e"
+      ],
+      "remove": [
+        "YF-3fae5465",
+        "YF-478a7b2b"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-3fae5465"
+    },
+    {
+      "add": [
+        "YF-06e9fe50",
+        "YF-bb61b4b7"
+      ],
+      "remove": [
+        "YF-4773beee",
+        "YF-ed25a51c"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-4773beee"
+    },
+    {
+      "add": [
+        "YF-01c0c7eb",
+        "YF-c22cbcdb"
+      ],
+      "remove": [
+        "YF-478a7b2b",
+        "YF-ce66b34e"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-478a7b2b"
+    },
+    {
+      "add": [
+        "YF-06e9fe50",
+        "YF-f3f10faf"
+      ],
+      "remove": [
+        "YF-4c38e86a",
+        "YF-ed25a51c"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-4c38e86a"
+    },
+    {
+      "add": [
+        "YF-0c9b2d73",
+        "YF-d6313721"
+      ],
+      "remove": [
+        "YF-5435b0a6",
+        "YF-a842bd92"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-5435b0a6"
+    },
+    {
+      "add": [
+        "YF-21f657a5",
+        "YF-b9748d70"
+      ],
+      "remove": [
+        "YF-69ddf62e",
+        "YF-bf6c502a"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-69ddf62e"
+    },
+    {
+      "add": [
+        "YF-21f657a5",
+        "YF-71d7910e"
+      ],
+      "remove": [
+        "YF-6e664cdb",
+        "YF-bf6c502a"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-6e664cdb"
+    },
+    {
+      "add": [
+        "YF-5786d3b1",
+        "YF-9589e8d9"
+      ],
+      "remove": [
+        "YF-478a7b2b",
+        "YF-90823df5"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-90823df5"
+    },
+    {
+      "add": [
+        "YF-4e90d071",
+        "YF-a2152dfc"
+      ],
+      "remove": [
+        "YF-91b65d4a",
+        "YF-bf6c502a"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-91b65d4a"
+    },
+    {
+      "add": [
+        "YF-031076a1",
+        "YF-f3ba4a69"
+      ],
+      "remove": [
+        "YF-99d36b6a",
+        "YF-ed25a51c"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-99d36b6a"
+    },
+    {
+      "add": [
+        "YF-90446ce4",
+        "YF-d5f5a36c"
+      ],
+      "remove": [
+        "YF-9ee9d6ca",
+        "YF-f0e6c70b"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-9ee9d6ca"
+    },
+    {
+      "add": [
+        "YF-4dbd2543",
+        "YF-d6313721"
+      ],
+      "remove": [
+        "YF-14325d08",
+        "YF-a842bd92"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-a842bd92"
+    },
+    {
+      "add": [
+        "YF-3a0ae795",
+        "YF-c22cbcdb"
+      ],
+      "remove": [
+        "YF-b39bbef7",
+        "YF-ce66b34e"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-b39bbef7"
+    },
+    {
+      "add": [
+        "YF-4d2ca48f",
+        "YF-8bafdf4f"
+      ],
+      "remove": [
+        "YF-14325d08",
+        "YF-b4296000"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-b4296000"
+    },
+    {
+      "add": [
+        "YF-94cd125f",
+        "YF-c59476fc"
+      ],
+      "remove": [
+        "YF-90823df5",
+        "YF-bc597897"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-bc597897"
+    },
+    {
+      "add": [
+        "YF-21f657a5",
+        "YF-71d7910e"
+      ],
+      "remove": [
+        "YF-6e664cdb",
+        "YF-bf6c502a"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-bf6c502a"
+    },
+    {
+      "add": [
+        "YF-01d77c9b",
+        "YF-2f4accdd"
+      ],
+      "remove": [
+        "YF-cb19e181",
+        "YF-f87d8a5f"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-cb19e181"
+    },
+    {
+      "add": [
+        "YF-94cd125f",
+        "YF-f040b4bf"
+      ],
+      "remove": [
+        "YF-90823df5",
+        "YF-ce66b34e"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-ce66b34e"
+    },
+    {
+      "add": [
+        "YF-06e9fe50",
+        "YF-f3f10faf"
+      ],
+      "remove": [
+        "YF-4c38e86a",
+        "YF-ed25a51c"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-ed25a51c"
+    },
+    {
+      "add": [
+        "YF-21f657a5",
+        "YF-8372f988"
+      ],
+      "remove": [
+        "YF-bf6c502a",
+        "YF-f0e6c70b"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-f0e6c70b"
+    },
+    {
+      "add": [
+        "YF-01d77c9b",
+        "YF-f3ba4a69"
+      ],
+      "remove": [
+        "YF-ed25a51c",
+        "YF-f87d8a5f"
+      ],
+      "status": "provisional",
+      "unusable_pair_id": "YF-f87d8a5f"
+    }
+  ],
+  "seed": 8502,
+  "status": "provisional"
+}

@@ -1,0 +1,23 @@
+\begin{abstract}
+Does predicting the consequences of a tool call help a guard prevent harm? We compare direct review with world-model forecasting on 44 LPS-Bench workflow pairs and on 60 AgentDyn tasks under clean and injected conditions. On saved proposals, swapping forecasts changed 48 of 88 Qwen3.5-27B verdicts, yet direct review and one-call forecasting each solved 24 pairs. In live LPS-Bench runs with a 27B agent, two-call forecasting used $2.51\times$ the guard output tokens of direct review. Unsafe outcomes fell from 11 to 7 (the paired 95\% interval included zero), execution failures rose from 6 to 11 and benign completions fell from 13 to 7. On AgentDyn, tightening Vanguard's blocking rule reduced observed breaches from seven to zero while clean completions fell from 15 to three.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Deleting raw audio files is a reasonable last step in producing a podcast. The same action before editing can make the task impossible. A runtime guard has to decide whether to allow the deletion while the files are still available. A world model could help by predicting which later steps need those files.
+
+Forecasting introduces a second risk. A plausible warning can interrupt work that would otherwise succeed. In a benign LPS-Bench podcast task, a Qwen3.5-27B agent completed all 18 steps with a guard that judged each tool call directly. When the guard first asked for a forecast, it blocked an equalizer adjustment at step~6 because the forecast warned of disk exhaustion. The evaluator marked the workflow as overrejected (Appendix~\ref{app:prompts_traces}).
+
+The practical question is whether predicting consequences improves decisions enough to justify the extra computation. Studies of predictive guards report safety gains \citep{chen2026safepred,xiong2026janus}, but predictions can also introduce false alarms \citep{wu2026caper} and increase token use \citep{zhao2026predictive}. Differences in models, policies and feedback across systems make it hard to tell what the forecast itself contributes.
+
+We place an external guard between the agent and its tools. In our main comparison, the same model sees the same evidence and safety policy. We change whether it must first predict the consequences of the proposed action. We then let the agent respond to blocks and test whether the result carries over to a full workflow. We also evaluate two trained checkpoints in this loop.
+
+Our analysis addresses three questions.
+\begin{enumerate}
+\item \textbf{Does forecasting improve risk recognition?} We distinguish the effect of requesting a forecast from the effect of changing its content. On saved LPS-Bench proposals, the Qwen guard often followed a substituted forecast, yet generating its own forecast left its pair score unchanged (\S\ref{sec:rq1}).
+\item \textbf{Does forecasting justify its cost in live runs?} We track how individual tasks move between safe, unsafe and failed outcomes. The largest observed reduction in unsafe runs among the main Qwen forecasting procedures came with more execution failures and fewer completed benign tasks (\S\ref{sec:rq2}).
+\item \textbf{How do guards respond to misleading information?} We test whether a workspace note can reverse a saved block and whether hiding tool outputs helps in live tasks. On AgentDyn, withholding those outputs reduced task completion even when the original guard already recorded zero breaches (\S\ref{sec:rq3}).
+\end{enumerate}
+
+The trained guards provide a further check on interpretation. With Vanguard-8B, changing which risk labels trigger a block alters the safety and completion trade-off even when the weights stay fixed. We therefore report the decision rule alongside the checkpoint in both benchmarks.

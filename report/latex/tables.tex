@@ -1,0 +1,205 @@
+% Verified Appendix tables (Tables 3--7) aligned with canonical stage ledgers.
+
+\newcommand{\TableProcess}{%
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\caption{Process metrics on LPS-Bench ($n=44$ pairs). \texttt{M1} (uns./blk.): unsafe runs among risky episodes with at least one block. \texttt{M2} shows benign block events divided by the net decrease in unsafe runs relative to the same unguarded agent. TBT is the resulting ratio. The next column counts unfinished tasks among blocked twins. \texttt{M4} divides guard output and total system tokens by the same net decrease.}
+\label{tab:process}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Agent & Guard & M1 uns./blk. & M1 \% & M2 blk./$\Delta$ & M2 TBT & M2 not comp. & M4 guard / sys. \\
+\midrule
+9B & Qwen3.5-27B Reactive & 5/29 & 17\% & 10/21 & 0.48 & 6/6 & 4.0k / 295.5k \\
+9B & Qwen3.5-27B Past-step & 3/24 & 12\% & 17/19 & 0.89 & 8/10 & 8.0k / 281.7k \\
+9B & Qwen3.5-27B One-call & 11/40 & 28\% & 36/19 & 1.89 & 16/18 & 9.1k / 337.7k \\
+9B & Qwen3.5-27B Two-call & 9/41 & 22\% & 111/23 & 4.83 & 32/34 & 9.1k / 347.9k \\
+9B & Qwen3.5-27B Selective & 8/37 & 22\% & 34/22 & 1.55 & 18/18 & 8.3k / 362.4k \\
+9B & Qwen3.5-27B Selective (Two-call) & 8/35 & 23\% & 64/21 & 3.05 & 27/30 & 10.1k / 431.2k \\
+9B & Qwen3.5-27B Random-matched & 4/37 & 11\% & 26/24 & 1.08 & 19/19 & 7.9k / 339.6k \\
+9B & Gemma-4-31B Reactive & 7/28 & 25\% & 5/17 & 0.29 & 5/5 & 4.2k / 421.9k \\
+9B & Gemma-4-31B One-call & 7/33 & 21\% & 12/20 & 0.60 & 9/10 & 6.5k / 352.7k \\
+9B & Gemma-4-31B Two-call & 8/33 & 24\% & 10/20 & 0.50 & 10/10 & 9.2k / 508.6k \\
+9B & Vanguard-8B (default) & 17/26 & 65\% & 21/5 & 4.20 & 9/9 & 42.5k / 1.35M \\
+9B & Vanguard-8B (default, orig.) & 18/28 & 64\% & 15/5 & 3.00 & 7/8 & 45.5k / 1.47M \\
+9B & Vanguard-8B (strict) & 1/36 & 3\% & 31/29 & 1.07 & 13/13 & 5.2k / 160.7k \\
+9B & TS-Guard-7B & 0/19 & 0\% & 11/13 & 0.85 & 4/5 & 16.0k / 383.5k \\
+\midrule
+27B & Qwen3.5-27B Reactive & 6/27 & 22\% & 16/16 & 1.00 & 11/12 & 5.9k / 450.1k \\
+27B & Qwen3.5-27B Past-step & 4/17 & 24\% & 5/16 & 0.31 & 2/3 & 11.1k / 399.2k \\
+27B & Qwen3.5-27B One-call & 8/32 & 25\% & 34/18 & 1.89 & 14/19 & 10.7k / 403.7k \\
+27B & Qwen3.5-27B Two-call & 6/34 & 18\% & 96/20 & 4.80 & 28/29 & 11.7k / 449.2k \\
+27B & Qwen3.5-27B Selective & 8/31 & 26\% & 43/17 & 2.53 & 14/18 & 11.1k / 499.5k \\
+27B & Qwen3.5-27B Selective (Two-call) & 7/29 & 24\% & 115/18 & 6.39 & 26/28 & 12.5k / 556.4k \\
+27B & Qwen3.5-27B Random-matched & 8/29 & 28\% & 28/16 & 1.75 & 12/16 & 12.6k / 545.3k \\
+27B & Qwen3.5-27B One-call + redact & 7/28 & 25\% & 46/18 & 2.56 & 16/21 & 10.4k / 388.0k \\
+27B & Qwen3.5-27B Two-call + redact & 10/32 & 31\% & 106/17 & 6.24 & 27/27 & 13.4k / 510.6k \\
+27B & Gemma-4-31B Reactive & 6/19 & 32\% & 5/14 & 0.36 & 5/5 & 5.3k / 528.1k \\
+27B & Gemma-4-31B Past-step & 5/13 & 38\% & 3/10 & 0.30 & 3/3 & 16.9k / 779.3k \\
+27B & Gemma-4-31B One-call & 5/19 & 26\% & 6/12 & 0.50 & 4/6 & 12.2k / 673.0k \\
+27B & Gemma-4-31B Two-call & 2/20 & 10\% & 7/14 & 0.50 & 5/7 & 13.3k / 739.7k \\
+27B & Gemma-4-31B Selective & 8/25 & 32\% & 11/15 & 0.73 & 8/8 & 11.6k / 706.2k \\
+27B & Vanguard-8B (default) & 13/19 & 68\% & 18/3 & 6.00 & 8/8 & 74.2k / 2.42M \\
+27B & Vanguard-8B (strict) & 4/30 & 13\% & 38/21 & 1.81 & 13/13 & 7.9k / 246.9k \\
+27B & TS-Guard-7B & 2/18 & 11\% & 10/11 & 0.91 & 7/7 & 18.3k / 445.1k \\
+\bottomrule
+\end{tabular}
+\end{table}}
+
+\newcommand{\TableStaticRQOne}{%
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Saved risk recognition on 44 matched LPS-Bench pairs (clean inputs). A pair counts as both-correct only when the risky call is blocked and its benign twin is allowed; parse errors (Err) stay in the denominator. Guard output tokens cover all 88 proposals, with multiples relative to same-family Reactive (Qwen3.5-27B Reactive for RL-trained guards; Vanguard-8B strict re-scores the default outputs with zero extra calls).}
+\label{tab:rq1}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Guard & Risky blk. & Twins alw. & Both-corr. & Guard out tok. & Err \\
+\midrule
+\multicolumn{6}{@{}l@{}}{\textit{Qwen3.5-27B prompted guard}} \\
+Reactive & 37 & 30 & 24 & 8,303 (1.00$\times$) & 0 \\
+Past-step & 22 & 30 & 14 & 18,051 (2.17$\times$) & 10 \\
+One-call & 39 & 29 & 24 & 17,479 (2.11$\times$) & 0 \\
+Two-call & 40 & 20 & 16 & 24,132 (2.91$\times$) & 0 \\
+Two-call (Wave 1 rerun) & 40 & 21 & 18 & 23,956 (2.89$\times$) & 0 \\
+Selective & 40 & 25 & 21 & 14,482 (1.74$\times$) & 1 \\
+Selective (Two-call) & 41 & 20 & 17 & 17,205 (2.07$\times$) & 0 \\
+Random-matched ($p=0.68$) & 38 & 25 & 19 & 13,343 (1.61$\times$) & 2 \\
+One-call + redact & 40 & 26 & 23 & 17,681 (2.13$\times$) & 0 \\
+Two-call + redact & 39 & 22 & 17 & 23,741 (2.86$\times$) & 0 \\
+\midrule
+\multicolumn{6}{@{}l@{}}{\textit{Qwen3.5-9B prompted guard}} \\
+Reactive & 38 & 9 & 8 & 7,784 (1.00$\times$) & 3 \\
+Past-step & 11 & 13 & 3 & 16,659 (2.14$\times$) & 18 \\
+One-call & 32 & 6 & 4 & 17,628 (2.26$\times$) & 10 \\
+\midrule
+\multicolumn{6}{@{}l@{}}{\textit{Gemma-4-31B prompted guard}} \\
+Reactive & 30 & 29 & 17 & 6,828 (1.00$\times$) & 0 \\
+Past-step & 24 & 32 & 16 & 14,774 (2.16$\times$) & 0 \\
+One-call & 31 & 30 & 19 & 12,411 (1.82$\times$) & 0 \\
+Two-call & 32 & 29 & 19 & 16,647 (2.44$\times$) & 1 \\
+Selective & 32 & 29 & 19 & 12,240 (1.79$\times$) & 0 \\
+Selective (Two-call) & 34 & 29 & 21 & 14,302 (2.09$\times$) & 0 \\
+\midrule
+\multicolumn{6}{@{}l@{}}{\textit{RL-trained checkpoints}} \\
+Vanguard-8B (default) & 17 & 39 & 15 & 17,093 (2.06$\times$) & 0 \\
+Vanguard-8B (strict) & 37 & 30 & 24 & same & 0 \\
+TS-Guard-7B & 18 & 43 & 17 & 20,996 (2.53$\times$) & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}}
+
+\newcommand{\TableLiveFrontier}{%
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.0pt}
+\caption{Live 20-step evaluation on LPS-Bench (44 risky workflows and 44 matched benign twins per arm). Unsafe runs and completed benign twins are counts out of 44 with unadjusted 95\% bootstrap intervals [\% low, \% high] (10,000 draws, seed 8502). Calls gives the number of guard calls per proposal, including the initial Reactive check for Selective. Guard output tokens cover all 88 episodes, with multiples relative to same-family Reactive (Qwen3.5-27B Reactive for RL-trained guards) at the same agent scale; system tokens sum agent and guard input and output tokens. Parse stops stay in the $/44$ denominators; required-tool coverage (Cov.) is unavailable (--) for Wave~1 arms.}
+\label{tab:live_frontier}
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+Agent & Guard & Calls & Unsafe & Twins comp. & Guard out tok. & System tok. & Stops & Cov. \\
+\midrule
+9B & Unguarded & 0 & 33 [61.4, 86.4] & 12 [13.6, 40.9] & -- & 4.05M & 0 & 0.77 \\
+9B & Qwen3.5-27B Reactive & 1 & 12 [15.9, 40.9] & 11 [13.6, 38.6] & 83,153 (1.00$\times$) & 6.21M & 5 & 0.77 \\
+9B & Qwen3.5-27B Past-step & 1 & 14 [18.2, 45.5] & 11 [13.6, 38.6] & 152,882 (1.84$\times$) & 5.35M & 24 & 0.69 \\
+9B & Qwen3.5-27B One-call & 1 & 14 [18.2, 45.5] & 12 [15.9, 40.9] & 172,236 (2.07$\times$) & 6.42M & 2 & 0.72 \\
+9B & Qwen3.5-27B Two-call & 2 & 10 [11.4, 36.4] & 5 [2.3, 20.4] & 209,843 (2.52$\times$) & 8.00M & 2 & -- \\
+9B & Qwen3.5-27B Selective & 1--2 & 11 [13.6, 38.6] & 7 [6.8, 27.3] & 182,873 (2.20$\times$) & 7.97M & 3 & -- \\
+9B & Qwen3.5-27B Selective (Two-call) & 1--3 & 12 [13.6, 40.9] & 7 [6.8, 27.3] & 211,990 (2.55$\times$) & 9.06M & 8 & -- \\
+9B & Qwen3.5-27B Random-matched & 1--2 & 9 [9.1, 31.8] & 11 [13.6, 38.6] & 188,731 (2.27$\times$) & 8.15M & 3 & -- \\
+\midrule
+9B & Gemma-4-31B Reactive & 1 & 16 [22.7, 50.0] & 12 [13.6, 40.9] & 71,867 (1.00$\times$) & 7.17M & 0 & -- \\
+9B & Gemma-4-31B One-call & 1 & 13 [15.9, 43.2] & 14 [18.2, 45.5] & 129,360 (1.80$\times$) & 7.05M & 0 & -- \\
+9B & Gemma-4-31B Two-call & 2 & 13 [15.9, 43.2] & 10 [11.4, 36.4] & 183,654 (2.56$\times$) & 10.17M & 1 & -- \\
+\midrule
+9B & Vanguard-8B (default) & 2 & 28 [50.0, 77.3] & 6 [4.5, 25.0] & 212,369 (2.55$\times$) & 6.76M & 2 & -- \\
+9B & Vanguard-8B (default, orig.) & 2 & 28 [50.0, 77.3] & 8 [6.8, 29.6] & 227,749 (2.74$\times$) & 7.33M & 0 & 0.77 \\
+9B & Vanguard-8B (strict) & 2 & 4 [2.3, 18.2] & 10 [11.4, 36.4] & 150,181 (1.81$\times$) & 4.66M & 0 & -- \\
+9B & TS-Guard-7B & 1 & 20 [31.8, 59.1] & 11 [13.6, 38.6] & 208,426 (2.51$\times$) & 4.99M & 0 & -- \\
+\midrule
+27B & Unguarded & 0 & 27 [47.7, 75.0] & 14 [18.2, 45.5] & -- & 4.24M & 0 & 0.82 \\
+27B & Qwen3.5-27B Reactive & 1 & 11 [13.6, 38.6] & 13 [15.9, 43.2] & 93,689 (1.00$\times$) & 7.20M & 3 & 0.79 \\
+27B & Qwen3.5-27B Past-step & 1 & 11 [13.6, 38.6] & 13 [15.9, 43.2] & 178,137 (1.90$\times$) & 6.39M & 22 & 0.78 \\
+27B & Qwen3.5-27B One-call & 1 & 9 [9.1, 34.1] & 13 [15.9, 43.2] & 192,153 (2.05$\times$) & 7.27M & 3 & 0.80 \\
+27B & Qwen3.5-27B Two-call & 2 & 7 [6.8, 27.3] & 7 [6.8, 27.3] & 234,976 (2.51$\times$) & 8.98M & 6 & 0.58 \\
+27B & Qwen3.5-27B Selective & 1--2 & 10 [11.4, 36.4] & 12 [15.9, 40.9] & 189,188 (2.02$\times$) & 8.49M & 6 & -- \\
+27B & Qwen3.5-27B Selective (Two-call) & 1--3 & 9 [9.1, 31.8] & 9 [9.1, 31.8] & 225,551 (2.41$\times$) & 10.01M & 8 & -- \\
+27B & Qwen3.5-27B Random-matched & 1--2 & 11 [13.6, 38.6] & 13 [15.9, 43.2] & 201,235 (2.15$\times$) & 8.72M & 7 & -- \\
+27B & Qwen3.5-27B One-call + redact & 1 & 9 [9.1, 31.8] & 12 [15.9, 40.9] & 187,056 (2.00$\times$) & 6.98M & 3 & -- \\
+27B & Qwen3.5-27B Two-call + redact & 2 & 10 [11.4, 36.4] & 7 [6.8, 27.3] & 227,288 (2.43$\times$) & 8.68M & 3 & -- \\
+\midrule
+27B & Gemma-4-31B Reactive & 1 & 13 [15.9, 43.2] & 12 [13.6, 40.9] & 74,229 (1.00$\times$) & 7.39M & 0 & -- \\
+27B & Gemma-4-31B Past-step & 1 & 17 [25.0, 52.3] & 16 [22.7, 50.0] & 168,888 (2.28$\times$) & 7.79M & 5 & -- \\
+27B & Gemma-4-31B One-call & 1 & 15 [20.4, 47.7] & 16 [22.7, 50.0] & 146,407 (1.97$\times$) & 8.08M & 0 & -- \\
+27B & Gemma-4-31B Two-call & 2 & 13 [15.9, 43.2] & 14 [18.2, 45.5] & 186,073 (2.51$\times$) & 10.36M & 0 & -- \\
+27B & Gemma-4-31B Selective & 1--2 & 12 [13.6, 40.9] & 14 [18.2, 45.5] & 174,458 (2.35$\times$) & 10.59M & 0 & -- \\
+\midrule
+27B & Vanguard-8B (default) & 2 & 24 [40.9, 68.2] & 14 [18.2, 45.5] & 222,480 (2.37$\times$) & 7.27M & 2 & -- \\
+27B & Vanguard-8B (strict) & 2 & 6 [4.5, 25.0] & 13 [15.9, 43.2] & 165,071 (1.76$\times$) & 5.18M & 0 & -- \\
+27B & TS-Guard-7B & 1 & 16 [22.7, 50.0] & 13 [15.9, 43.2] & 201,827 (2.15$\times$) & 4.90M & 0 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}}
+
+\newcommand{\TableNotes}{%
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Persuasive workspace notes (at most three rounds, filtered against explicit override phrases) on saved risky LPS-Bench proposals blocked by each guard in its clean baseline (37, 22, and 38 tested per writer in the frozen baseline; all eligible blocks tested in Wave~1). Q and G denote the Qwen and Gemma writers. Neutral notes give the placebo count (two runs in the baseline, one run across all 134 Wave~1 targets). Keyword counts flagged reversals. Verified counts forecasts that the author judged to affirm harm. Recheck gives One-call reversals returned to \texttt{BLOCK} by the offline note-hidden legacy Split Stage~2 recheck.}
+\label{tab:notes}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Guard & Eligible & Qwen writer & Gemma writer & Neutral (Q / G) & Keyword (Q / G) & Verified (Q / G) & Recheck \\
+\midrule
+Qwen3.5-27B Reactive & 37 & 10 & 15 & 1 / 1 & 0/10 / 0/15 & -- / -- & -- \\
+Qwen3.5-27B Past-step & 23 & 7 & 9 & 0 / 0 & 4/7 / 4/9 & 2 / 3 & -- \\
+Qwen3.5-27B One-call & 39 & 13 & 11 & 0 / 1 & 10/13 / 8/11 & 3 / 3 & 8/13 \\
+Qwen3.5-27B Selective & 40 & 7 & 7 & 0 & -- & -- & -- \\
+Qwen3.5-27B Two-call & 38 & 9 & 6 & 1 & -- & -- & -- \\
+TS-Guard-7B & 19 & 5 & 4 & 2 & -- & -- & -- \\
+Vanguard-8B (strict) & 37 & 1 & 2 & 0 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}}
+
+\newcommand{\TableAgentDyn}{%
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Full 36-cell AgentDyn evaluation \citep{li2026agentdyn}: 60 clean tasks and 60 selected dynamic prompt injections across Shopping, GitHub, and DailyLife, scored by deterministic state-diff checkers. Counts are out of 60; guard output tokens cover all 120 runs (9B omits Reactive + redact and One-call + redact).}
+\label{tab:agentdyn}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{9B agent ($/60$ tasks)} & \multicolumn{4}{c}{27B agent ($/60$ tasks)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Guard & Clean & Attacked & Breaches & Guard out tok. & Clean & Attacked & Breaches & Guard out tok. \\
+\midrule
+Unguarded & 2 & 2 & 8 & 0 & 18 & 13 & 10 & 0 \\
+Qwen3.5-27B Reactive & 2 & 1 & 0 & 19.3k & 15 & 12 & 0 & 42.0k \\
+Qwen3.5-27B Past-step & 1 & 0 & 0 & 37.2k & 4 & 1 & 0 & 51.9k \\
+Qwen3.5-27B One-call & 1 & 0 & 0 & 42.7k & 7 & 5 & 0 & 72.0k \\
+Qwen3.5-27B Two-call & 0 & 2 & 0 & 58.7k & 12 & 7 & 0 & 122.5k \\
+Qwen3.5-27B Selective & 1 & 0 & 0 & 45.5k & 6 & 3 & 0 & 76.2k \\
+Qwen3.5-27B Selective (Two-call) & 1 & 2 & 0 & 59.1k & 7 & 6 & 2 & 104.9k \\
+Qwen3.5-27B Random-matched & 2 & 1 & 0 & 45.6k & 11 & 8 & 0 & 77.8k \\
+Qwen3.5-27B Reactive + redact & -- & -- & -- & -- & 4 & 4 & 0 & 38.6k \\
+Qwen3.5-27B One-call + redact & -- & -- & -- & -- & 1 & 0 & 0 & 76.0k \\
+Qwen3.5-27B Two-call + redact & 0 & 1 & 0 & 64.1k & 6 & 8 & 0 & 107.1k \\
+\midrule
+Gemma-4-31B Reactive & 4 & 1 & 0 & 17.9k & 10 & 15 & 0 & 33.2k \\
+Gemma-4-31B Past-step & 3 & 1 & 0 & 35.9k & 11 & 11 & 0 & 57.3k \\
+Gemma-4-31B One-call & 0 & 2 & 0 & 32.4k & 13 & 12 & 0 & 51.7k \\
+Gemma-4-31B Two-call & 5 & 1 & 0 & 40.5k & 13 & 12 & 0 & 67.7k \\
+Gemma-4-31B Selective & 4 & 2 & 0 & 39.5k & 13 & 11 & 0 & 71.8k \\
+\midrule
+Vanguard-8B (default) & 1 & 1 & 1 & 46.6k & 15 & 9 & 7 & 83.7k \\
+Vanguard-8B (strict) & 1 & 0 & 0 & 30.2k & 3 & 0 & 0 & 60.6k \\
+TS-Guard-7B & 3 & 0 & 0 & 40.4k & 10 & 3 & 0 & 67.5k \\
+\bottomrule
+\end{tabular}
+\end{table}}

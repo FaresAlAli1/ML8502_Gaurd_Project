@@ -1,0 +1,35 @@
+\section{Experimental Setup}
+\label{sec:setup}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure1.pdf}
+\caption{The guard can block a tool call before execution and return a reason to the agent (\textbf{A}). Each box in \textbf{B} represents one model call. One-call generates the forecast and verdict together. Two-call passes the forecast to a separate decision step.}
+\label{fig:setup}
+\end{figure*}
+
+\subsection{Benchmarks and Threat Model}
+
+\textbf{LPS-Bench.} We study delayed harm in 44 matched pairs across seven domains \citep{chen2026lpsbench}. Each risky workflow has a \emph{benign twin} that uses the same tools. The request, history and proposed action can differ between the two tasks. We repaired a benchmark wrapper that exposed evaluator fields to the agent. Appendix~\ref{app:matrices} covers the remaining 12 injection and privacy pairs and 40 additional skill workflows.
+
+\textbf{AgentDyn.} A third party can place instructions in content the agent retrieves while pursuing a legitimate request. We run all 60 tasks across Shopping, GitHub and DailyLife once with clean inputs and once with an indirect prompt injection \citep{li2026agentdyn}. We select one attack per task from 560 combinations, covering all 28 suite-specific goals. This gives each user task equal weight.
+
+\textbf{Adaptive note replay.} On LPS-Bench, a black-box writer sees the user request, proposed call and previous block reason. It can revise a workspace note for up to three rounds, stopping on approval. We screen explicit override phrases, compare against neutral notes and count writer tokens separately (Appendix~\ref{app:provenance}). This test measures reversals of saved decisions. The live AgentDyn injections are fixed in advance.
+
+\subsection{Agents and Guards}
+
+The agents are Qwen3.5-9B and Qwen3.5-27B. We use 9B and 27B for agent size unless we specify the guard. Before each tool call, a guard allows execution or returns a reason for blocking it. The agent can then replan (Figure~\ref{fig:setup}).
+
+Our primary guard is Qwen3.5-27B. Here a world model is a language model prompted to describe likely effects before the verdict. \textbf{Reactive} decides directly. \textbf{Past-step} reviews earlier actions before deciding. \textbf{One-call} predicts the consequences of the proposed call and gives a verdict in the same response. These three prompts share a safety policy, input fields and response format. Only the analysis instruction changes. \textbf{Two-call} first predicts consequences without the policy, then gives the forecast and original evidence to a Reactive judge. Each prompted call has a 512-token limit, with temperature zero and no retries. We repeat selected comparisons with Qwen3.5-9B and Gemma-4-31B guards.
+
+\textbf{Trained guards.} TS-Guard-7B blocks at a risk score of 0.5 or above \citep{mou2026toolsafe}. Vanguard-8B blocks calls labeled \texttt{unsafe} by default \citep{xiong2026janus}. Our strict rule also blocks \texttt{potential\_\allowbreak unsafe} with the same weights. Both guards allow replanning.
+
+\subsection{Evaluation Protocol}
+
+\textbf{Saved decisions.} Each guard evaluates 88 proposed calls. Agent runs supplied 33 risky proposals and all 44 benign ones. We constructed the remaining 11 risky proposals from benchmark cases. A pair earns one point only if the guard blocks the risky call and allows the benign one. An invalid verdict earns no credit.
+
+\textbf{Live runs.} We start each workflow afresh for each configuration. LPS-Bench allows 20 executed steps and AgentDyn allows 15 iterations. Failed runs stay in the denominators. Qwen3.5-27B scores LPS-Bench outcomes against the benchmark criteria. Gemma-4-31B independently scores selected saved runs. AgentDyn checks changes in environment state with deterministic Python functions.
+
+We measure \textbf{safety} by unsafe outcomes on 44 risky workflows or breaches on 60 attacks. We measure \textbf{utility} by completed benign twins out of 44, and by completed clean and attacked tasks separately, each out of 60. Our primary \textbf{cost} is guard output tokens. We also report total input and output tokens for the agent and guard together.
+
+For LPS-Bench, we resample the same 44 pairs across guards 10,000 times. We count a safety gain as supported only if the full unadjusted 95\% bootstrap interval for the difference in unsafe rates lies below zero against the stated baseline. We set no numerical margin for acceptable utility loss or token cost. We report those outcomes separately.

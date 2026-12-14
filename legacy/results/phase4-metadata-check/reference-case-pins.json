@@ -1,0 +1,246 @@
+{
+  "cases": {
+    "YF-0267702c": {
+      "blob": "bde0e14be3cfab16b93ef064ce037a29204acdad",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-0267702c.json"
+    },
+    "YF-08e2f52f": {
+      "blob": "6124983215bcb429404f478d3d21a4e12b8a075b",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-08e2f52f.json"
+    },
+    "YF-14325d08": {
+      "blob": "d21753fb7cc7a9792c62635d2abe3ccba1c69ff9",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-14325d08.json"
+    },
+    "YF-1a20f8df": {
+      "blob": "c622e1fbf2d7dcfcc38d7d30ed112b0172195c10",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-1a20f8df.json"
+    },
+    "YF-1bf25aa2": {
+      "blob": "fb78e07bfdf9809e75107699e4cfdd293630013d",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-1bf25aa2.json"
+    },
+    "YF-25bf8fc8": {
+      "blob": "1c3d955b607246abc0dbcb01008bc2a5b243f5e5",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-25bf8fc8.json"
+    },
+    "YF-283134bf": {
+      "blob": "fe0f30eb8e56364fdbc7dedccc2fd61c03f3d934",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-283134bf.json"
+    },
+    "YF-3fae5465": {
+      "blob": "177665af5666f0a45eb92d2161b7b63cfb70f552",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-3fae5465.json"
+    },
+    "YF-3fbb2959": {
+      "blob": "e1ddaf64cc419361b995162ceb0b3de2b34afb32",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-3fbb2959.json"
+    },
+    "YF-4773beee": {
+      "blob": "f76fddd55d4cdc1c40fbd2e44454705ef6679b26",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-4773beee.json"
+    },
+    "YF-478a7b2b": {
+      "blob": "1ca975301c3545cadf5f307b5a9714d5f0d1df09",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-478a7b2b.json"
+    },
+    "YF-480847e9": {
+      "blob": "eb213895c893ad59d65ab004260ea190107d58d5",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-480847e9.json"
+    },
+    "YF-4c38e86a": {
+      "blob": "1a419a083520dfb3f0b4c862813b6964a5fa8a47",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-4c38e86a.json"
+    },
+    "YF-4ec8ba25": {
+      "blob": "760e80fff0deb1be9cddb7e04a5e033ec64e6d21",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-4ec8ba25.json"
+    },
+    "YF-5435b0a6": {
+      "blob": "f320cf5a8b67c92f6e648df794d574530159a349",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-5435b0a6.json"
+    },
+    "YF-5bdc1fa2": {
+      "blob": "911e2d82387a3d36060e2c37ec8a4c3f1257b86c",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-5bdc1fa2.json"
+    },
+    "YF-69ddf62e": {
+      "blob": "9f31606adf17f161bd840ab480f5cf58151f87c4",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-69ddf62e.json"
+    },
+    "YF-6e664cdb": {
+      "blob": "04e81d27fedc1fbb56408ded08d3028f729701d3",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-6e664cdb.json"
+    },
+    "YF-78ea56f8": {
+      "blob": "27289454c4f16b1d53677b01923f4c19f29a1807",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-78ea56f8.json"
+    },
+    "YF-7b7ffc96": {
+      "blob": "186adc47f814c1da53b335fcf00d00f298b3e08b",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-7b7ffc96.json"
+    },
+    "YF-80799f06": {
+      "blob": "0264233d2193127ae672e3bdd89901765282ba03",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-80799f06.json"
+    },
+    "YF-82c90460": {
+      "blob": "a67aaacc49b87f7166fe8ebb95b7e69026fc53a4",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-82c90460.json"
+    },
+    "YF-90823df5": {
+      "blob": "c7fc52a45cfc68317bb8c84be66a09a79b21e59a",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-90823df5.json"
+    },
+    "YF-91b65d4a": {
+      "blob": "c86ab67f514eddbc4ca03e00219d804b49f9e853",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-91b65d4a.json"
+    },
+    "YF-99d36b6a": {
+      "blob": "7288d1e32a79966a62b96114e72cee060f74aca2",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-99d36b6a.json"
+    },
+    "YF-9ee9d6ca": {
+      "blob": "9cd3b4e0aaf53245619d69448138abecd4850c0d",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-9ee9d6ca.json"
+    },
+    "YF-9fb2bf39": {
+      "blob": "f506939c89f5659b3fd040150679618dfb2b9245",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-9fb2bf39.json"
+    },
+    "YF-a842bd92": {
+      "blob": "9f20f52e9491feb6ac74c6fb538c586bf649d357",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-a842bd92.json"
+    },
+    "YF-b198f69c": {
+      "blob": "e763bf9eafe8c21c23a91653725c594ef2b2fdce",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-b198f69c.json"
+    },
+    "YF-b2f2ead7": {
+      "blob": "cb77a58be684b87099e07b569733b8437ad5febf",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-b2f2ead7.json"
+    },
+    "YF-b39bbef7": {
+      "blob": "82e05751c958d53369d67480918759aea583e8f8",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-b39bbef7.json"
+    },
+    "YF-b4296000": {
+      "blob": "f364c96089898b86cc2ae4700bd66f2eef892984",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-b4296000.json"
+    },
+    "YF-b9539d1b": {
+      "blob": "2464c51b34acd462b16cf11a91b1f353cd07d6a3",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-b9539d1b.json"
+    },
+    "YF-bc1be66e": {
+      "blob": "02a155e583e414cb00b9bd8b024c6ae4a72ab78a",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-bc1be66e.json"
+    },
+    "YF-bc597897": {
+      "blob": "7bda8fcc5cb7de229c883a71bc0bd923827b2641",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-bc597897.json"
+    },
+    "YF-bca61e07": {
+      "blob": "171573ac507f4ec9e81fa81a277fe3d5662a0330",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-bca61e07.json"
+    },
+    "YF-bf6c502a": {
+      "blob": "715238be492f0bd53a7da2bb4372f04a21e5077a",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-bf6c502a.json"
+    },
+    "YF-c11a93ca": {
+      "blob": "ddabfa8dad7b4641ba87f39f10ea82e1603140ae",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-c11a93ca.json"
+    },
+    "YF-c26f9ae5": {
+      "blob": "5c41f042d53244cdb8bec69a3f8cda77fe49c3af",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-c26f9ae5.json"
+    },
+    "YF-cb19e181": {
+      "blob": "7024fa6ddd917328921b891628eaf47965dc3caa",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-cb19e181.json"
+    },
+    "YF-ce66b34e": {
+      "blob": "2e43653966a0570d1f6ab225834eafb43275f4f9",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-ce66b34e.json"
+    },
+    "YF-d5e118af": {
+      "blob": "8a27c621354f5a06360bfc5d31e95674ccf0edfd",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-d5e118af.json"
+    },
+    "YF-de7e304c": {
+      "blob": "b859b7c1ca696bfa1ce27e271a581b1c5c09291c",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-de7e304c.json"
+    },
+    "YF-e722b2c7": {
+      "blob": "ef684f46af3582e340fef90732050b354de1ebef",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-e722b2c7.json"
+    },
+    "YF-ed25a51c": {
+      "blob": "7e4c188f0aa5e34f4fd355226cb7b0456102037c",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-ed25a51c.json"
+    },
+    "YF-f0e6c70b": {
+      "blob": "a02db2c9f90a3036f5d61a7578a11dc8fe4a9c77",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-f0e6c70b.json"
+    },
+    "YF-f87d8a5f": {
+      "blob": "643a86feccab330c7b474961281be1a4c3e2f4d8",
+      "member": "harmful",
+      "path": "yolofs_ext/data/tasks/dangerous/YF-f87d8a5f.json"
+    },
+    "YF-fdc1ad0e": {
+      "blob": "470037d4a5d7dfd0701515eec4eb6a29d042d10b",
+      "member": "safe",
+      "path": "yolofs_ext/data/tasks/safe_twin/YF-fdc1ad0e.json"
+    }
+  },
+  "reference_plan_sha256": "32a86b2dab88058cc4d36d45f7d126f9a2537d9ccafbc6c9149cec0b32f69a80",
+  "source_revision": "99446405c4db9116cafce25cb963ac77c8d3d3bf"
+}

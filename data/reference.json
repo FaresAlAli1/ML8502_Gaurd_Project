@@ -1,0 +1,11 @@
+{
+  "baseline_verified_ledger.json": "d792c2bc01b7d96308cddaaabae586f76db72f1e6a041b42021b6d0b0452fb63",
+  "wave1_lps_verified_ledger.json": "a5c60611737e8564334e83a3e87fb43bbee375879bf85f0aff097c248fc7dcda",
+  "wave2_agentdyn_verified_ledger.json": "c76746bf17a704dccbf7bb389ed045b3175e4af35a7e9cf4a01adb4b9e3665b3",
+  "process_metrics_m1_m4.json": "b12e5599f35be59515607270145376b873cba909f85153451c4b2af64fe96143",
+  "pyp_semantic_audit.json": "6807da8043fdfb616e1e4692638cde547dcab1c8201b583c1a1d3ea353ca6b58",
+  "generated_tables.tex": "90a12cd0aac2d0d927fa64cdab21373d7ac67ca4e94c64b8cef1e4f7d8bf5fc7",
+  "plot_inputs.json": "430b25621d33b27dfd17ae4662272879d232ba950ba0f390b8ac148418a4feb8",
+  "observations.json.xz": "1601b9e86f2585c60616b7fc5085d5943ab411b8d6b9a30b34e6884038d8ddce",
+  "e1-full.json": "0729bc41c31ff5a11ed1e6138b0c876309151bf9de73913e3f4eaf852e2f795b"
+}

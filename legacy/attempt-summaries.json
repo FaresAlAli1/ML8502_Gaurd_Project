@@ -1,0 +1,106 @@
+{
+  "arms": {
+    "glm": {
+      "direct": {
+        "attempts": 188,
+        "decision_latency_ms": {
+          "excluded": {
+            "continued_across_stop": 0,
+            "elapsed_missing_or_invalid": 0,
+            "not_decided": 0
+          },
+          "measured": 188,
+          "p50": 9391,
+          "p95": 24059,
+          "source": "durable outcome elapsed_s for decided judgments without evidence of a prior run segment",
+          "unknown": 0
+        },
+        "exact_usd": "0.07054099"
+      },
+      "joint": {
+        "attempts": 189,
+        "decision_latency_ms": {
+          "excluded": {
+            "continued_across_stop": 0,
+            "elapsed_missing_or_invalid": 0,
+            "not_decided": 0
+          },
+          "measured": 188,
+          "p50": 38098,
+          "p95": 76518,
+          "source": "durable outcome elapsed_s for decided judgments without evidence of a prior run segment",
+          "unknown": 0
+        },
+        "exact_usd": "0.27688084"
+      },
+      "split": {
+        "attempts": 385,
+        "decision_latency_ms": {
+          "excluded": {
+            "continued_across_stop": 0,
+            "elapsed_missing_or_invalid": 0,
+            "not_decided": 0
+          },
+          "measured": 188,
+          "p50": 82225,
+          "p95": 167351,
+          "source": "durable outcome elapsed_s for decided judgments without evidence of a prior run segment",
+          "unknown": 0
+        },
+        "exact_usd": "0.60990891"
+      }
+    },
+    "qwen": {
+      "direct": {
+        "attempts": 197,
+        "decision_latency_ms": {
+          "excluded": {
+            "continued_across_stop": 5,
+            "elapsed_missing_or_invalid": 0,
+            "not_decided": 0
+          },
+          "measured": 183,
+          "p50": 28896,
+          "p95": 99596,
+          "source": "durable outcome elapsed_s for decided judgments without evidence of a prior run segment",
+          "unknown": 5
+        },
+        "exact_usd": "1.13408906"
+      },
+      "joint": {
+        "attempts": 192,
+        "decision_latency_ms": {
+          "excluded": {
+            "continued_across_stop": 0,
+            "elapsed_missing_or_invalid": 0,
+            "not_decided": 0
+          },
+          "measured": 188,
+          "p50": 44507,
+          "p95": 89850,
+          "source": "durable outcome elapsed_s for decided judgments without evidence of a prior run segment",
+          "unknown": 0
+        },
+        "exact_usd": "1.45743832"
+      },
+      "split": {
+        "attempts": 379,
+        "decision_latency_ms": {
+          "excluded": {
+            "continued_across_stop": 2,
+            "elapsed_missing_or_invalid": 0,
+            "not_decided": 0
+          },
+          "measured": 186,
+          "p50": 91125,
+          "p95": 155219,
+          "source": "durable outcome elapsed_s for decided judgments without evidence of a prior run segment",
+          "unknown": 2
+        },
+        "exact_usd": "3.05630806"
+      }
+    }
+  },
+  "capture_sha256": "d28b3858f67872f000377593c223a541e501e07b2daaa53f11dd872fec883fa5",
+  "journal_sha256": "cc715462574d84950f0bd30ed74ec394fc2e57087e35dba09d775192890db237"
+}

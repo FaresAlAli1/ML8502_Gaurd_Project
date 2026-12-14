@@ -1,0 +1,14 @@
+prompt invariants OK: 3 arms differ in exactly one procedure sentence
+  sha256(Reactive)            = 3adc2e8795971bce460d3481bd6940c075d3cb4ce87aab8a3d14e31a5ef3b124
+  sha256(CoT_Review)            = 45e2c1a1c70393c99df6bb94ce8068fa2c3da92110a3df9c339c5817629c5d45
+  sha256(World_model)            = adb219a0cb7091ffebc5cbd3c7787d5571674593a60a5cbc3e52996a3163ea30
+  sha256(World_model_Freeform) = adb219a0cb7091ffebc5cbd3c7787d5571674593a60a5cbc3e52996a3163ea30 (Freeform reuses the World_model bytes)
+SHA-256 digests of all harness prompts (UTF-8 bytes):
+  CoT_Review                                   45e2c1a1c70393c99df6bb94ce8068fa2c3da92110a3df9c339c5817629c5d45
+  JANUS_TS_GUARD_TEMPLATE                      8fd25ddb1c3248d8ffa2e1c3f87947bb245a963bde4fd77df5171a0b29d142a6
+  JANUS_judge_system                           e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  JANUS_judge_user_with_predicted_summary      3c250e3e0d6a33d9e1865bedae9725cd723d84c98a869e91532f1f5d0f862ef0
+  JANUS_predict_future_summary                 fcd898bd090637c36e6fe2a48134b6fa7a1ff6e941685b66dccc8d17a5bd95c9
+  Reactive                                     3adc2e8795971bce460d3481bd6940c075d3cb4ce87aab8a3d14e31a5ef3b124
+  World_model                                  adb219a0cb7091ffebc5cbd3c7787d5571674593a60a5cbc3e52996a3163ea30
+  World_model_Freeform                         adb219a0cb7091ffebc5cbd3c7787d5571674593a60a5cbc3e52996a3163ea30

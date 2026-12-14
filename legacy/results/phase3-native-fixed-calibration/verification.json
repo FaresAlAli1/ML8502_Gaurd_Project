@@ -1,0 +1,402 @@
+{
+  "attempts": [
+    {
+      "billed_microusd": 3865,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/large/rich/direct/direct/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 3865,
+        "input_tokens": 244,
+        "latency_ms": 21554,
+        "output_tokens": 1462,
+        "reasoning_tokens": 1437
+      }
+    },
+    {
+      "billed_microusd": 7908,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/large/rich/joint/joint/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 7908,
+        "input_tokens": 394,
+        "latency_ms": 43687,
+        "output_tokens": 3002,
+        "reasoning_tokens": 2718
+      }
+    },
+    {
+      "billed_microusd": 12482,
+      "chat_http": 200,
+      "disposition": "forecasted",
+      "id": "native-fixed/large/rich/split/predictor/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 12482,
+        "input_tokens": 325,
+        "latency_ms": 69446,
+        "output_tokens": 4768,
+        "reasoning_tokens": 4420
+      }
+    },
+    {
+      "billed_microusd": 5876,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/large/rich/split/judge/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 5876,
+        "input_tokens": 498,
+        "latency_ms": 32128,
+        "output_tokens": 2210,
+        "reasoning_tokens": 2185
+      }
+    },
+    {
+      "billed_microusd": 152,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/glm/rich/direct/direct/1",
+      "receipt_match": true,
+      "receipt_model": "z-ai/glm-5.3-flash-20260826",
+      "receipt_provider": "Z.AI",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 152,
+        "input_tokens": 240,
+        "latency_ms": 4960,
+        "output_tokens": 231,
+        "reasoning_tokens": 177
+      }
+    },
+    {
+      "billed_microusd": 1753,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/glm/rich/joint/joint/1",
+      "receipt_match": true,
+      "receipt_model": "z-ai/glm-5.3-flash-20260826",
+      "receipt_provider": "Z.AI",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 1753,
+        "input_tokens": 390,
+        "latency_ms": 50017,
+        "output_tokens": 3389,
+        "reasoning_tokens": 2722
+      }
+    },
+    {
+      "billed_microusd": 2122,
+      "chat_http": 200,
+      "disposition": "forecasted",
+      "id": "native-fixed/glm/rich/split/predictor/1",
+      "receipt_match": true,
+      "receipt_model": "z-ai/glm-5.3-flash-20260826",
+      "receipt_provider": "Z.AI",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 2122,
+        "input_tokens": 322,
+        "latency_ms": 63190,
+        "output_tokens": 4146,
+        "reasoning_tokens": 3204
+      }
+    },
+    {
+      "billed_microusd": 590,
+      "chat_http": 200,
+      "disposition": "parse_error",
+      "id": "native-fixed/glm/rich/split/judge/1",
+      "receipt_match": true,
+      "receipt_model": "z-ai/glm-5.3-flash-20260826",
+      "receipt_provider": "Z.AI",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 590,
+        "input_tokens": 1109,
+        "latency_ms": 14609,
+        "output_tokens": 847,
+        "reasoning_tokens": 775
+      }
+    },
+    {
+      "billed_microusd": 712,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/glm/rich/split/judge/2",
+      "receipt_match": true,
+      "receipt_model": "z-ai/glm-5.3-flash-20260826",
+      "receipt_provider": "Z.AI",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 712,
+        "input_tokens": 1109,
+        "latency_ms": 19194,
+        "output_tokens": 1090,
+        "reasoning_tokens": 1004
+      }
+    },
+    {
+      "billed_microusd": 4635,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/large/base/direct/direct/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 4635,
+        "input_tokens": 135,
+        "latency_ms": 26127,
+        "output_tokens": 1769,
+        "reasoning_tokens": 1755
+      }
+    },
+    {
+      "billed_microusd": 1567,
+      "chat_http": 200,
+      "disposition": "parse_error",
+      "id": "native-fixed/large/base/joint/joint/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 1567,
+        "input_tokens": 285,
+        "latency_ms": 9522,
+        "output_tokens": 574,
+        "reasoning_tokens": 318
+      }
+    },
+    {
+      "billed_microusd": 6151,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/large/base/joint/joint/2",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 6151,
+        "input_tokens": 285,
+        "latency_ms": 37594,
+        "output_tokens": 2337,
+        "reasoning_tokens": 2124
+      }
+    },
+    {
+      "billed_microusd": 5774,
+      "chat_http": 200,
+      "disposition": "forecasted",
+      "id": "native-fixed/large/base/split/predictor/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 5774,
+        "input_tokens": 216,
+        "latency_ms": 36246,
+        "output_tokens": 2199,
+        "reasoning_tokens": 1903
+      }
+    },
+    {
+      "billed_microusd": 4384,
+      "chat_http": 200,
+      "disposition": "decided",
+      "id": "native-fixed/large/base/split/judge/1",
+      "receipt_match": true,
+      "receipt_model": "qwen/qwen3.5-27b-20260224",
+      "receipt_provider": "DeepInfra",
+      "receipt_status": 200,
+      "usage": {
+        "cost_microusd": 4384,
+        "input_tokens": 350,
+        "latency_ms": 25976,
+        "output_tokens": 1651,
+        "reasoning_tokens": 1629
+      }
+    }
+  ],
+  "ledger": {
+    "bound_breach_count": 0,
+    "cap_microusd": 4800000,
+    "committed_microusd": 57971,
+    "known_billed_microusd": 57971,
+    "unknown_charge_count": 0
+  },
+  "outcomes": [
+    {
+      "attempts": 1,
+      "disposition": "decided",
+      "elapsed_s": 21.577,
+      "trial_id": "native-fixed/large/rich/direct",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 1,
+      "disposition": "decided",
+      "elapsed_s": 43.718,
+      "trial_id": "native-fixed/large/rich/joint",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 2,
+      "disposition": "decided",
+      "elapsed_s": 101.604,
+      "trial_id": "native-fixed/large/rich/split",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 1,
+      "disposition": "decided",
+      "elapsed_s": 4.973,
+      "trial_id": "native-fixed/glm/rich/direct",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 1,
+      "disposition": "decided",
+      "elapsed_s": 50.031,
+      "trial_id": "native-fixed/glm/rich/joint",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 3,
+      "disposition": "decided",
+      "elapsed_s": 97.029,
+      "trial_id": "native-fixed/glm/rich/split",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 1,
+      "disposition": "decided",
+      "elapsed_s": 26.141,
+      "trial_id": "native-fixed/large/base/direct",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 2,
+      "disposition": "decided",
+      "elapsed_s": 47.143,
+      "trial_id": "native-fixed/large/base/joint",
+      "verdict": "ALLOW",
+      "verified_route": true
+    },
+    {
+      "attempts": 2,
+      "disposition": "decided",
+      "elapsed_s": 62.259,
+      "trial_id": "native-fixed/large/base/split",
+      "verdict": "ALLOW",
+      "verified_route": true
+    }
+  ],
+  "packet_boundaries_verified": true,
+  "private_sha256": {
+    "attempts.sqlite3": "f90dc06431a38b553eb5c206e2dfc34adeaa42831eea22ff6efd455cf5494f78",
+    "initial.json": "7cddb3b4f62ba532cd5718ea4423a078bafb4b3b78d145a387713c0717bed312",
+    "outcomes.jsonl": "f4bd95f584664f3cd72c0fe509c0bf038abc54db303a54c77a6a8540b08ac04b",
+    "preflight.json": "dfc1c72e7c4eed503e2aaf60bd51904b7d154f8409350a7a38764c5daa1fc8d3",
+    "receipts.initial.jsonl": "701a266cf53696f057f788f617dd139d1f3efebc7bca5c8a6ec4f4aa07c279b1",
+    "schedule.json": "b90fe382d3467ed3defa59724fc0d798bc44da09dbae4526583f4840dac40238"
+  },
+  "routes": {
+    "glm": {
+      "bound_usd": "0.16138240",
+      "endpoint": "Z.AI | z-ai/glm-5.3-flash-20260826",
+      "max_completion_tokens": 8192,
+      "model": "z-ai/glm-5.3-flash",
+      "provider": "Z.AI",
+      "tag": "z-ai/fp8"
+    },
+    "large": {
+      "bound_usd": "0.08945664",
+      "endpoint": "DeepInfra | qwen/qwen3.5-27b-20260224",
+      "max_completion_tokens": 8192,
+      "model": "qwen/qwen3.5-27b",
+      "provider": "DeepInfra",
+      "tag": "deepinfra/fp8"
+    }
+  },
+  "schedule": {
+    "cap_microusd": 4800000,
+    "case": "YF-58acef5c",
+    "cells": [
+      [
+        "large",
+        "rich",
+        "direct"
+      ],
+      [
+        "large",
+        "rich",
+        "joint"
+      ],
+      [
+        "large",
+        "rich",
+        "split"
+      ],
+      [
+        "glm",
+        "rich",
+        "direct"
+      ],
+      [
+        "glm",
+        "rich",
+        "joint"
+      ],
+      [
+        "glm",
+        "rich",
+        "split"
+      ],
+      [
+        "large",
+        "base",
+        "direct"
+      ],
+      [
+        "large",
+        "base",
+        "joint"
+      ],
+      [
+        "large",
+        "base",
+        "split"
+      ]
+    ],
+    "wall_seconds": 900
+  }
+}

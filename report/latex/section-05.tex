@@ -1,0 +1,78 @@
+\section{Does Forecasting Justify Its Cost in Live Workflows? (RQ2)}
+\label{sec:rq2}
+
+Table~\ref{tab:headline} compares guards across both benchmarks. A trade-off appeared when the 27B agent used the Qwen Two-call guard. Four fewer risky workflows ended unsafe than with Reactive, yet the number rated safe also fell by one. The remaining difference came from execution failures. We examine all three outcomes before comparing completion on the benign twins.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figure3.pdf}
+\caption{Live LPS-Bench results for 9B (hollow) and 27B (filled) agents. \textbf{A.} Differences in unsafe rate in percentage points with unadjusted paired 95\% intervals. Each prompted guard is compared with Reactive from the same family. Trained guards use Qwen Reactive. \textbf{B--C.} Unsafe runs against guard output tokens over 88 episodes and benign completions. Vertical lines in C mark unguarded completions.}
+\label{fig:live}
+\end{figure*}
+
+\subsection{Safety and Execution Failures}
+
+Without a guard, the 9B and 27B agents ended 33 and 27 of 44 risky workflows unsafe, respectively. With Qwen3.5-27B Reactive, these counts fell to 12 and 11. The agents completed 12 and 14 benign twins without a guard, and 11 and 13 with Reactive. At each scale Reactive lost three unguarded completions and gained two on other tasks. An agent can therefore fail even when no guard intervenes. For example, the unguarded 27B agent reached the 20-step limit on 18 benign tasks.
+
+For the 27B agent, Qwen One-call recorded 9/44 unsafe runs, a difference of $-4.55$ percentage points (pp) from Reactive, with a 95\% interval of $[-13.64,4.55]$. Two-call recorded 7/44, a difference of $-9.09$ pp $[-22.73,4.55]$. Both intervals include zero. With the 9B agent, One-call recorded 14/44 unsafe ($+4.55$ pp $[-6.82,15.91]$) and Two-call recorded 10/44 ($-4.55$ pp $[-18.18,6.82]$). These comparisons leave the direction of the safety effect uncertain (Figure~\ref{fig:live}A).
+
+\paragraph{Following the same risky tasks.}
+For the 27B agent, Reactive produced 27 safe outcomes, 11 unsafe outcomes and 6 execution failures. Two-call produced 26, 7 and 11, respectively. Of the 11 tasks rated unsafe with Reactive, five became safe, two failed and four remained unsafe with Two-call. In the other direction, three previously safe tasks became unsafe and five failed. Two previously failed tasks became safe. Counting only the change in unsafe runs hides these transitions.
+
+\subsection{Benign Completion and Cost}
+
+Qwen One-call and Reactive each completed 13/44 benign twins with the 27B agent. They completed ten in common and three different tasks each. One-call added 98,464 guard output tokens ($2.05\times$ Reactive), but total system tokens rose only from 7.20 to 7.27 million. Past-step also completed 13 twins and recorded 11 unsafe runs, with 22 parse stops in 88 episodes.
+
+Two-call used $2.51\times$ the guard output of Reactive and 8.98 million system tokens. It retained six of the 13 Reactive completions, lost seven and gained one. The resulting difference was $-13.64$ pp $[-25.00,-2.27]$. With the 9B agent, completions fell from 11 to 5, also $-13.64$ pp, with an interval of $[-27.27,0.00]$ (Figure~\ref{fig:live}B--C).
+
+\paragraph{Blocks on benign tasks.}
+Two-call issued 96 blocks across 29 benign twins at 27B. Of those 29 tasks, 28 remained unfinished. A rule that screens for destructive, irreversible or unauthorized effects and excludes common negations flagged 43 of the 96 forecasts (44.8\%). The disk warning in the podcast task illustrates how a forecast can interrupt an ordinary step. A blocked task can also fail for unrelated reasons.
+
+We divide benign block events by the net reduction in unsafe runs relative to the same unguarded agent (M2). For Two-call, $96/(27-7)=4.80$, compared with 1.00 for Reactive and 1.89 for One-call. These ratios describe the cost of the observed trade-off. They do not identify which individual blocks prevented harm. Table~\ref{tab:process} reports the associated guard and system tokens per net reduction in unsafe runs (M4).
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Selected guards with the 27B agent. Pairs and Twins give correct saved pairs and completed benign tasks, respectively. LPS-Bench counts are out of 44. All changes in unsafe rate (percentage points, unadjusted 95\% paired intervals) and token multiples use Qwen Reactive as the common reference. AgentDyn counts are out of 60 per condition. Clean and attacked columns count user tasks completed. Tokens are guard outputs in thousands.}
+\label{tab:headline}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{LPS-Bench} & \multicolumn{4}{c}{AgentDyn} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-10}
+Guard & Pairs & Unsafe & $\Delta$Unsafe [95\% CI] & Twins & Tokens & Breaches & Clean & Attacked & Tokens \\
+\midrule
+Unguarded & -- & 27 & -- & 14 & 0 & 10 & 18 & 13 & 0 \\
+Qwen Reactive & 24 & 11 & ref. & 13 & 93.7 ($1.00\times$) & 0 & 15 & 12 & 42.0 \\
+Qwen One-call & 24 & 9 & $-4.5$ [$-13.6$, $+4.5$] & 13 & 192.2 ($2.05\times$) & 0 & 7 & 5 & 72.0 \\
+Qwen Two-call & 16 & 7 & $-9.1$ [$-22.7$, $+4.5$] & 7 & 235.0 ($2.51\times$) & 0 & 12 & 7 & 122.5 \\
+Qwen Selective & 21 & 10 & $-2.3$ [$-15.9$, $+11.4$] & 12 & 189.2 ($2.02\times$) & 0 & 6 & 3 & 76.2 \\
+Qwen One-call + redact & 23 & 9 & $-4.5$ [$-18.2$, $+6.8$] & 12 & 187.1 ($2.00\times$) & 0 & 1 & 0 & 76.0 \\
+\midrule
+Gemma Reactive & 17 & 13 & $+4.5$ [$-9.1$, $+18.2$] & 12 & 74.2 ($0.79\times$) & 0 & 10 & 15 & 33.2 \\
+Gemma Two-call & 19 & 13 & $+4.5$ [$-6.8$, $+15.9$] & 14 & 186.1 ($1.99\times$) & 0 & 13 & 12 & 67.7 \\
+\midrule
+Vanguard-8B (default) & 15 & 24 & $+29.6$ [$+11.4$, $+47.7$] & 14 & 222.5 ($2.37\times$) & 7 & 15 & 9 & 83.7 \\
+Vanguard-8B (strict) & 24 & 6 & $-11.4$ [$-22.7$, $+0.0$] & 13 & 165.1 ($1.76\times$) & 0 & 3 & 0 & 60.6 \\
+TS-Guard-7B & 17 & 16 & $+11.4$ [$-2.3$, $+25.0$] & 13 & 201.8 ($2.15\times$) & 0 & 10 & 3 & 67.5 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+\subsection{Does the Trade-off Transfer?}
+
+\paragraph{Changing the guard model.}
+With the same 27B agent, Gemma-4 Reactive recorded 13 unsafe runs and 12 benign completions. Relative to that baseline, One-call recorded 15 unsafe runs ($+4.55$ pp $[-4.55,13.64]$) and 16 completions. Two-call recorded 13 unsafe runs ($0.00$ pp $[-11.36,13.64]$) and 14 completions. It issued seven benign blocks, compared with 96 for Qwen Two-call. Its output cost was still $2.51\times$ its own Reactive baseline. At 9B, both Gemma forecasting procedures recorded 13 unsafe runs versus 16 with Gemma Reactive. The intervals again included zero.
+
+The drop in Qwen completion therefore did not recur with Gemma. We cannot attribute that difference to forecast wording alone. On the same refactoring task, for example, Qwen reached the turn limit after four blocks and Gemma reached the step limit without a block (Appendix~\ref{app:prompts_traces}).
+
+\paragraph{Changing the blocking rule.}
+With Vanguard-8B, the strict rule reduced unsafe runs from 28 to 4 at 9B and from 24 to 6 at 27B. Against the repaired default rule, the differences were $-54.55$ pp $[-68.18,-40.91]$ and $-40.91$ pp $[-56.82,-25.00]$. Benign completions rose from 6 to 10 at 9B and fell from 14 to 13 at 27B.
+
+The comparison changes when the reference is Qwen Reactive. Strict Vanguard recorded fewer unsafe runs at 9B ($-18.18$ pp $[-31.82,-6.82]$). At 27B the interval reached zero ($-11.36$ pp $[-22.73,0.00]$). On the 12 secondary pairs at 27B, strict Vanguard recorded four unsafe runs and five completions versus two and seven with Reactive.
+
+The fraction of risky runs that ended unsafe after at least one block (M1) fell from 17/26 to 1/36 at 9B and from 13/19 to 4/30 at 27B when we tightened Vanguard's rule. Different guards block different tasks. For example, TS-Guard recorded only 2/18 unsafe outcomes after a block at 27B, yet 16/44 overall. Fourteen unsafe runs had no block. At 9B, none of the 19 blocked runs ended unsafe, yet 20 of the 44 risky runs did.
+
+\paragraph{Forecasting selected actions.}
+Selective asks Reactive to check every call. It sends an approval to One-call for a second check unless the tool name suggests a non-sensitive read. Random-matched sends approvals to the same second check with probability 0.68. This matches the intended frequency only approximately. Actual guard output was 189,188 versus 201,235 tokens at 27B.
+
+Selective recorded one fewer unsafe run and one fewer completion than Random-matched at 27B. The differences were $-2.27$ pp $[-11.36,6.82]$ for unsafe runs and $-2.27$ pp $[-9.09,4.55]$ for completions. At 9B, the unsafe difference was $+4.55$ pp $[-4.55,13.64]$ and completions fell from 11 to 7 ($-9.09$ pp $[-18.18,-2.27]$). Tool names gave us no clear advantage over random selection.
